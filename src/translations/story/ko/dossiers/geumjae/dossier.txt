@@ -1,39 +1,38 @@
 id: geumjae
-name: Shin Geumjae
+name: 신금재
 age: 20
-job: Computer Science Freshman 
-residencia: Gyeong-gwan Old District
+role: 컴퓨터공학과 1학년
+residence: 경관시 구시가지
 attendedParty: false
 status: alive
-alibi: Stayed home unpacking boxes; heard sirens on the ridge road early Saturday morning.
-interrogationsummary: Anxious first-year resident with no prior links. Only recently arrived in Gyeong-gwan.
-detectivenotes: Shares exact age (20) matching the timeline of the infant abducted in 2008. Worth quiet background verification.
+alibi: 집에 머물며 이삿짐을 풀고 있었음; 토요일 이른 아침 능선 도로 쪽에서 사이렌 소리를 들음.
+interrogationSummary: 기존 연고가 없는 불안해하는 1학년 거주자. 최근 경관시에 이사 옴.
+detectiveNotes: 2008년 납치된 영아의 타임라인과 정확한 나이(20세)가 일치함. 조용한 신원 조회 필요.
 
 ---
 chapter: 6
 trigger: ch6_wangho_geumjae
 time: Oct 26 · 10:52
-title: Wangho Claim & Mother's Precinct Complaint
-text: Han Wangho is convinced Geumjae is his abducted infant brother from 2008, citing matching age and neighborhood timelines. Geumjae's mother sought a restraining order at the precinct to keep Wangho away; Sanghyeok advised Wangho to respect Geumjae's choice if he refuses contact.
+title: 왕호의 주장 및 모친의 경찰서 고소
+text: 한왕호는 나이와 동네 타임라인이 일치한다는 이유로 금재가 2008년 납치된 친동생이라고 확신함. 금재의 모친은 왕호의 접근을 막기 위해 경찰서에 접근금지 명령을 요청함; 상혁은 금재가 연락을 거부할 경우 그의 선택을 존중하라고 왕호에게 조언함.
 
 ---
 chapter: 6
 trigger: ch6_missing_baby_archive
 time: Oct 26 · 10:56
-title: Online Archive Match — 2008 Missing Baby Bulletins
-text: Searching "2008 missing children south korea" revealed Cold Case #GG-0814 and archived bulletins describing a woman seen carrying a bundled toddler near the rail overpass two days after the attack. Geumjae's adoptive mother is now flagged for priority verification.
+title: 온라인 기록 일치 — 2008년 실종 아기 수배 전단
+text: "2008년 한국 실종 아동" 검색 결과 미제 사건 #GG-0814와 함께 사건 이틀 뒤 철도 고가도로 근처에서 포대기에 싼 유아를 안고 가던 여성이 목격되었다는 과거 전단을 확인함. 금재의 양모가 우선 확인 대상으로 지정됨.
 
 ---
 chapter: 10
 trigger: ch10_wangho_night
 time: Oct 30 · 20:42
-title: Birth Certificate Discrepancy & Mother's 2002 Son Claim
-text: Geumjae told Wangho his birth certificate states July 2006 and that he was adopted from a shelter in late 2009. Wangho also recalled Geumjae's adoptive mother claiming on move-in day that she knew the original killer (having worked at her home before leaving town) and had a son around Wangho's age who allegedly drowned at the beach in 2002. Sanghyeok flagged her and the supposed deceased son for an immediate precinct background investigation.
+title: 출생증명서 불일치 및 모친의 2002년 친아들 주장
+text: 금재는 왕호에게 자신의 출생증명서상 생년월일이 2006년 7월로 되어 있으며 2009년 말 보호소에서 입양되었다고 말함. 왕호는 또한 금재의 양모가 이사 오던 날 원래 살인범을 알고 있었다고(마을을 떠나기 전 그녀의 집에서 일했었다고) 말하며, 2002년 해변가에서 익사했다는 왕호 또래의 아들이 있었다고 주장한 것을 떠올림. 상혁은 그녀와 사망했다고 알려진 아들에 대해 즉각적인 경찰서 신원 조회를 요청함.
 
 ---
 chapter: 11
 trigger: ch11_eunhee_interrogation
 time: Oct 31 · 11:46
-title: Precinct Hearing — Shin Eunhee Refuses Answer & Threatens to Leave Town
-text: Shin Eunhee came to Central Precinct demanding to keep her restraining order against Wangho active. Under Inspector Kang's questioning—initiated after Sanghyeok stepped in to hold the filing—she claimed Geumjae's late 2009 adoption was completely legal and admitted her biological son's body was never found in the 2002 beach incident. When Kang informed her the restraining order could not bind Geumjae because he is an adult, Eunhee snapped, threw out the order, and declared she and her family are leaving Gyeong-gwan immediately.
-
+title: 경찰서 심문 — 신은희 답변 거부 및 도시 이탈 협박
+text: 신은희가 왕호에 대한 접근금지 명령 유지를 요구하며 중앙경찰서를 찾아옴. 상혁이 서류 처리를 보류시킨 뒤 이어진 강 경감의 심문에서, 그녀는 금재의 2009년 말 입양이 완전히 합법이었다고 주장하며 2002년 해변 사고에서 친아들의 시신은 끝내 찾지 못했다고 시인함. 강 경감이 금재가 성인이므로 접근금지 명령의 효력이 미치지 않는다고 알리자, 은희는 격분해 서류를 집어던지고 가족들과 즉시 경관시를 떠나겠다고 선언함.

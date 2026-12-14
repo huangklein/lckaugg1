@@ -1,22 +1,22 @@
 id: mina
-name: Song Mina
+name: 송민아
 age: 22
-papel: Architecture Sophomore · Party Guest
-residencia: Dorm 400 · North Wing
+role: 건축학과 2학년 · 파티 참석자
+residence: 기숙사 400호 · 북동관
 attendedParty: true
 status: alive
-alibi: Attended the villa party from 22:15 until 01:15 with Chaewon; scanned her Dorm 400 hallway keycard at 01:32.
-interrogationsummary: Recalled the patio floodlights flickering off around 01:05 right before she and Chaewon left. Mentioned hearing a sharp metallic click near the side hedge as guests ordered cabs along the driveway.
-detectivenotes: Dorm access logs verify 01:32 re-entry at Dorm 400 (North Wing). Note on floodlights turning off aligns with unlatched rear gate window.
+alibi: 채원과 함께 22:15부터 01:15까지 빌라 파티에 참석한 뒤, 01:32에 기숙사 400호 복도 카드키를 태깅함.
+interrogationSummary: 자신과 채원이 떠나기 직전인 01:05경 파티오 투광등이 깜빡이며 꺼졌던 것을 기억함. 진입로 쪽에서 손님들이 택시를 부를 때 옆 생울타리 근처에서 날카로운 금속성 딸깍 소리를 들었다고 진술함.
+detectiveNotes: 기숙사 출입 기록상 01:32 기숙사 400호(북동관) 입실 확인됨. 투광등 소등 증언은 뒷문 잠금 해제 시간대와 일치함.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 21:25
-title: Garden Floodlight Detail
-text: Clarified in second questioning that Dohyeon's outdoor timer usually kept garden floodlights on until 03:00—someone manually tripped the patio switch before 01:15.
+title: 정원 투광등 상세 진술
+text: 2차 조사에서 도현의 야외 타이머는 보통 03:00까지 정원 투광등을 켜 두도록 설정되어 있었으므로, 누군가 01:15 이전에 수동으로 파티오 스위치를 내렸을 것이라고 명확히 진술함.
 
 ---
 chapter: 4
 time: Oct 25 · 12:05
-title: Witness Relocation Concern
-text: Packed an overnight bag at Dorm 400 after rumors spread that all party witnesses were being targeted; still reachable at Gyeong-gwan Dorms 400–600.
+title: 목격자 이동 우려
+text: 파티 목격자 전원이 표적이 되고 있다는 소문이 퍼진 뒤 기숙사 400호에서 외박용 가방을 쌌으나, 여전히 경관 기숙사 400~600호로 연락 가능함.

@@ -1,52 +1,49 @@
-# Kiin — Instagram Posts
-# Add new posts separated by ---
-# Drop images in this folder and set Image: filename.jpg (or Image: none)
+# 김기인 — 인스타그램 게시물
 
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Gyeong-gwan Press Desk
+Location: 경관시 취재 데스크
 Time: 14 DAYS AGO
 Likes: 1285
 Saved: false
 Image: /assets/media/kiinpost1_db432ed1.jpg
 Palette: #27272a, #52525b, #d4d4d8
-Caption: Walking past racks like this feels like visiting a museum of how we used to consume history.
+Caption: 이런 가판대 옆을 지나갈 때면 우리가 역사를 소비하던 방식의 박물관에 들른 기분이 듭니다.
 Comments:
-ghost | print_archive | print_archive | 14d | Print journalism hits different when it's local crime coverage. Keep digging.
-ghost | anon_tipster09 | anon_tipster09 | 13d | Check the 2008 precinct transfer logs if you haven't already.
-ghost | media_ethics_kr | media_ethics_kr | 13d | Half the city only finds out what's really happening through your column.
-ghost | coldcase_2008 | coldcase_2008 | 13d | Check the witness statements from October 29, 2008—they never matched the official closure report.
-ghost | herald_reader | herald_reader | 12d | Still pick up every morning edition because of your investigative pieces.
+ghost | print_archive | print_archive | 14일 전 | 지역 범죄 취재는 역시 지면 기사가 묵직하네요. 계속 파헤쳐 주세요.
+ghost | anon_tipster09 | anon_tipster09 | 13일 전 | 아직 안 보셨다면 2008년 경찰서 인계 기록도 꼭 확인해 보세요.
+ghost | media_ethics_kr | media_ethics_kr | 13일 전 | 도시 절반이 오직 기자님 칼럼을 통해서만 진짜 상황을 알게 됩니다.
+ghost | coldcase_2008 | coldcase_2008 | 13일 전 | 2008년 10월 29일 목격자 진술서 확인해 보세요—공식 종결 보고서와 전혀 맞지 않습니다.
+ghost | herald_reader | herald_reader | 12일 전 | 기자님 탐사 보도 때문에 여전히 매일 아침 신문을 사 봅니다.
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Gyeong-gwan Precinct Perimeter
+Location: 경관경찰서 외곽
 Time: 20 DAYS AGO
 Likes: 1940
 Saved: false
 Image: /assets/media/kiinpost2_ec64e2cc.jpg
 Palette: #1e293b, #0f172a, #be123c
-Caption: Extra officers swept the lower district blocks again at dusk. More informations on the website.
+Caption: 해 질 녘 추가 경력이 구시가지 하단 구역을 다시 수색했습니다. 자세한 내용은 웹사이트에서 확인하세요.
 Comments:
-ghost | nightwatch_kr | nightwatch_kr | 20d | Sweeping the streets at dusk doesn't help when people are disappearing behind locked doors.
-ghost | local_reader_19 | local_reader_19 | 19d | Do you have any update on the cold case files from 2008? My aunt still lives two blocks from there.
-ghost | jh_journalism | jh_journalism | 19d | That shot says everything about how tense the precinct is right now.
-ghost | seongnam_mom | seongnam_mom | 19d | My daughter attends GGU and none of us are sleeping until they catch whoever is doing this.
-ghost | press_freedom_kr | press_freedom_kr | 18d | Thank you for staying on the ground when city officials tried to bury the story.
+ghost | nightwatch_kr | nightwatch_kr | 20일 전 | 잠긴 문 뒤에서 사람들이 사라지는데 저녁에 거리만 순찰한다고 무슨 소용입니까.
+ghost | local_reader_19 | local_reader_19 | 19일 전 | 2008년 미제 사건 파일에 대한 새로운 소식 있나요? 저희 이모가 아직도 거기서 두 블록 떨어진 곳에 사세요.
+ghost | jh_journalism | jh_journalism | 19일 전 | 이 사진 한 장이 지금 경찰서 분위기가 얼마나 살얼음판인지 다 말해주네요.
+ghost | seongnam_mom | seongnam_mom | 19일 전 | 딸이 경관대 다니는데 범인이 잡힐 때까지 아무도 잠을 못 자고 있습니다.
+ghost | press_freedom_kr | press_freedom_kr | 18일 전 | 시 관계자들이 사건을 덮으려 할 때 현장을 지켜주셔서 감사합니다.
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Gyeong-gwan Rehearsal District
+Location: 경관시 합주실 지구
 Time: 31 DAYS AGO
 Likes: 2418
 Saved: false
 Image: /assets/media/kiinpost3_18317b9e.jpg
 Palette: #450a0a, #991b1b, #27272a
-Caption: Inside what remains of the burned AllStar rehearsal garage after the Sept 20 arson. More information on the website.
+Caption: 9월 20일 방화 사건 이후 불에 탄 AllStar 합주실 차고의 잔해 내부. 자세한 내용은 웹사이트에서 확인하세요.
 Comments:
-ghost | citizen_882 | citizen_882 | 31d | Five people dead in one night and the police still won't release a single suspect name?
-ghost | minji.press | minji.press | 31d | Stay safe covering this beat, Kiin. The 2008 connection has the whole district terrified.
-ghost | gg_resident04 | gg_resident04 | 31d | Wait so the rabbit costume really was stolen out of the precinct vault?? How does that even happen
-ghost | seoul_desk_daily | seoul_desk_daily | 30d | Solid reporting as always. Only outlet in Gyeong-gwan actually asking real questions.
-ghost | crimewatch.kr | crimewatch.kr | 30d | Does the precinct even have CCTV footage of whoever took the 2008 evidence?
-ghost | yoon_legal | yoon_legal | 30d | Five victims and zero arrests after the fire is unacceptable. Keep publishing.
-
+ghost | citizen_882 | citizen_882 | 31일 전 | 하룻밤에 다섯 명이 죽었는데 경찰은 아직도 용의자 이름 하나 공개를 안 합니까?
+ghost | minji.press | minji.press | 31일 전 | 이 사건 취재할 때 몸조심하세요, 기인 선배. 2008년 연관성 때문에 구역 전체가 공포에 떨고 있어요.
+ghost | gg_resident04 | gg_resident04 | 31일 전 | 잠깐, 그럼 토끼 의상이 정말 경찰서 보관소에서 도난당한 거라고요?? 어떻게 그런 일이 가능하죠
+ghost | seoul_desk_daily | seoul_desk_daily | 30일 전 | 언제나처럼 탄탄한 보도네요. 경관시에서 진짜 질문을 던지는 유일한 언론사입니다.
+ghost | crimewatch.kr | crimewatch.kr | 30일 전 | 경찰서에 2008년 증거물을 훔쳐 간 범인의 CCTV 영상이라도 남아 있나요?
+ghost | yoon_legal | yoon_legal | 30일 전 | 화재로 5명이나 희생됐는데 체포자가 0명이라는 건 말도 안 됩니다. 계속 보도해 주세요.

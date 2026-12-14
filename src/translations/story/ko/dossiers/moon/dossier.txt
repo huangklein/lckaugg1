@@ -1,26 +1,23 @@
 id: moon
-name: Moon Hyeonjun
+name: 문현준
 age: 23
-papel: Computer Science Senior · Party Guest
-residencia: Dorm 304 
+role: 컴퓨터공학과 4학년 · 파티 참석자
+residence: 기숙사 304호
 attendedParty: true
 status: alive
 deadFromChapter: 10
-alibi: Claims he kept watch near the front hallway of Dohyeon's villa and walked back to Dorm 304 around 02:00.
-interrogationsummary: Defensive throughout questioning. Accused Lee Sanghyeok of hiding secrets inside the republic instead of focusing on the questions.
-detectivenotes: Nothing to add.
+alibi: 도현의 빌라 앞쪽 복도 근처를 살피다 02:00경 기숙사 304호로 걸어 돌아왔다고 주장함.
+interrogationSummary: 조사 내내 방어적인 태도. 질문에 답하는 대신 이상혁이 기숙사 안에서 비밀을 숨기고 있다고 비난함.
+detectiveNotes: 특이사항 없음.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 20:20
-title: Statement Regarding Lee Minhyung
-text: Claims Minhyung left the main floor alone after taking a phone call shortly after midnight.
+title: 이민형 관련 진술
+text: 자정 직후 민형이 전화를 한 통 받은 뒤 혼자 메인 층을 떠났다고 진술함.
 
 ---
 if_dead: moon
 time: Oct 30 · 09:45
-title: Found Lifeless — Dormitory Block 304
-text: Found without life inside Dorm 304 after uniformed entrance guards vanished overnight, leaving a heavy pool of blood across the living room floor. Investigators treat the homicide as possibly another victim of the Bunny Killer.
-
-
-
+title: 사망한 채 발견 — 기숙사 304호
+text: 정복 경비원들이 밤사이 사라진 뒤 기숙사 304호 거실 바닥에 흥건한 핏자국을 남긴 채 숨진 채 발견됨. 수사팀은 이 살인 사건 역시 토끼 살인마의 또 다른 소행일 가능성으로 수사 중임.

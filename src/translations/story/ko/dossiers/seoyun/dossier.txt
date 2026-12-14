@@ -1,22 +1,22 @@
 id: seoyun
-name: Han Seoyun
+name: 한서윤
 age: 22
-papel: Media & Film Senior · Party Guest 
-residencia: Dorm 400 · North Wing
+role: 미디어영상학부 4학년 · 파티 참석자
+residence: 기숙사 400호 · 북동관
 attendedParty: true
 status: alive
-alibi: Brought a Polaroid camera to Dohyeon's villa; left with upperclassmen at 01:30 via the main avenue.
-interrogationsummary: Remembered taking quick snapshots near the foyer coat rack; recalled seeing Dohyeon exchange hushed words with Minseok near the stairs before Minseok walked outside alone.
-detectivenotes: Check Polaroid prints from the coat rack—may show who stayed behind past 01:00 or wore dark coats near the rear exit.
+alibi: 도현의 빌라에 폴라로이드 카메라를 가져갔으며 01:30경 선배들과 큰길을 통해 귀가함.
+interrogationSummary: 현관 옷걸이 근처에서 즉석 사진을 찍었던 것을 기억함; 민석이 혼자 밖으로 걸어 나가기 전 계단 근처에서 도현과 민석이 나지막한 목소리로 대화를 나누는 것을 보았다고 진술함.
+detectiveNotes: 옷걸이 근처에서 찍은 폴라로이드 사진 확인 필요—01:00 이후 남아 있던 사람이나 뒷문 근처에서 어두운 코트를 입은 인물이 찍혔을 가능성 있음.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 22:05
-title: Coat Rack Polaroids
-text: Turned in four Polaroids taken between 23:30 and 00:45; edges show crowded guests indoors, but two coats on the rack vanished before 01:20.
+title: 옷걸이 주변 폴라로이드 사진
+text: 23:30~00:45 사이 촬영한 폴라로이드 4장을 제출함; 화면 가장자리에 실내의 붐비는 손님들이 보이며, 옷걸이에 걸려 있던 코트 두 벌이 01:20 이전에 사라진 점이 확인됨.
 
 ---
 chapter: 4
 time: Oct 25 · 15:00
-title: Campus Darkroom Closure
-text: Gyeong-gwan University locked the evening studio and darkroom wing in the Dorm 400 vicinity; Seoyun stayed in Dorm 400 all Sunday.
+title: 캠퍼스 암실 폐쇄
+text: 경관대학교가 기숙사 400호 인근 야간 스튜디오 및 암실 동을 폐쇄함; 서윤은 일요일 내내 기숙사 400호에 머무름.

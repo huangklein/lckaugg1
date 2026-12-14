@@ -1,10 +1,10 @@
 id: yujin
-name: Seo Yujin
+name: 서유진
 age: 21
-papel: Design Junior · Campus Witness
-residencia: Dorm 500 · East Courtyard
+role: 디자인학과 3학년 · 캠퍼스 목격자
+residence: 기숙사 500호 · 동쪽 안뜰
 attendedParty: false
 status: alive
-alibi: Remained inside Dorm 500 preparing midterm studio boards with roommates; floor swipe records show no late-night departures.
-interrogationsummary: Recalled spotting Moon and another Dorm 304 resident talking tensely outside the Arts Building earlier that week before both walked off in separate directions.
-detectivenotes: Consistent with campus camera footage near the Arts walkway. Witness cleared of involvement.
+alibi: 기숙사 500호 안에서 룸메이트들과 중간고사 실기 보드를 준비하며 머무름; 층 출입 기록상 심야 외출 내역 없음.
+interrogationSummary: 그 주 초 예술관 밖에서 문과 다른 기숙사 304호 거주자가 긴장한 채 이야기를 나누다 각자 다른 방향으로 걸어가는 것을 목격했다고 진술함.
+detectiveNotes: 예술관 산책로 근처 캠퍼스 CCTV 영상과 일치함. 용의선상에서 제외됨.

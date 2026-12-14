@@ -1,19 +1,16 @@
 id: kiin
-name: Kim Kiin
+name: 김기인
 age: 27
-papel: Investigative Journalist
-residencia: Downtown Gyeong-gwan Press Loft
+role: 탐사보도 기자
+residence: 경관시 중심가 언론인 로프트
 attendedParty: false
 status: alive
-alibi: Worked late at the press office cross-referencing 2008 precinct archive files; verified by building keycard access at 00:42.
-interrogationsummary: Turned the tables during questioning, pressing officers on why the 2008 evidence locker breach remained covered up until the AllStar fire.
-detectivenotes: Actively investigating the missing rabbit costume and the 2008 abduction. Holds independent copies of old press clippings.
+alibi: 신문사 사무실에서 늦게까지 2008년 경찰서 기록보관소 파일을 대조 작업함; 00:42 건물 출입 카드 기록으로 확인됨.
+interrogationSummary: 조사 도중 오히려 역으로 2008년 증거물 보관소 침입 사건이 AllStar 화재 전까지 왜 은폐되었는지 경찰들을 추궁함.
+detectiveNotes: 사라진 토끼 의상과 2008년 유괴 사건을 적극적으로 취재 중. 옛 신문 기사 스크랩 사본을 독자적으로 보유하고 있음.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 20:25
-title: Press Inquiry Flag
-text: Already contacted precinct press desk requesting confirmation on whether Minhyung's murder shares signature marks with the 2008 rabbit killings.
-
-
-
+title: 언론 취재 요청 주의보
+text: 이미 경찰서 홍보실에 민형의 살해 수법이 2008년 토끼 살인 사건의 특징적인 흔적과 일치하는지 확인을 요청함.

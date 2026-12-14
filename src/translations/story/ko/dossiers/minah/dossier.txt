@@ -1,10 +1,10 @@
 id: minah
-name: Song Minah
+name: 송민아(직장인)
 age: 27
-papel: Convenience Store Cashier · Party Guest
-residencia: Seongnam-ro · Officetel 8F
+role: 편의점 캐셔 · 파티 참석자
+residence: 성남로 · 오피스텔 8층
 attendedParty: true
 status: alive
-alibi: Returned on the 22:10 Seoul train, stopped by Dohyeon's villa from 23:15 to 01:18, and scanned into her Seongnam-ro officetel lobby at 01:36.
-interrogationsummary: Confirmed Dohyeon invited her circle from Seoul and Gyeong-gwan. Recalled the kitchen hallway getting crowded past midnight and noticed two unfamiliar dark-coated guests slipping toward the rear hedge path around 00:50.
-detectivenotes: Rail transit card, rideshare receipt, and officetel lobby log verify departure and arrival times.
+alibi: 22:10 서울발 기차로 돌아온 뒤 23:15부터 01:18까지 도현의 빌라에 들렀고, 01:36 성남로 오피스텔 로비에 출입 기록이 남음.
+interrogationSummary: 도현이 서울과 경관시 지인들을 초대했다고 확인함. 자정이 지나자 주방 복도가 붐볐으며, 00:50경 어두운 코트를 입은 낯선 손님 두 명이 뒤쪽 생울타리 길 쪽으로 빠져나가는 것을 보았다고 진술함.
+detectiveNotes: 철도 교통카드, 승차 공유 영수증, 오피스텔 로비 출입 기록으로 출도착 시각 검증 완료.

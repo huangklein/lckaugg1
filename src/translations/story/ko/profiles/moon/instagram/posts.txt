@@ -2,7 +2,7 @@
 
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 
-Time: 15일 전
+Time: 15 days AGO
 Likes: 842
 Saved: false
 Image: /assets/media/moonpost1_084c4e0b.jpg
@@ -18,7 +18,7 @@ kwanghee | 광희 | kwanghee.k | 14일 전 | 드디어 비밀번호 기억해 �
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 
-Time: 200일 전
+Time: 200 DAYS AGO
 Likes: 1120
 Saved: false
 Image: /assets/media/moonpost2_aa8ce2c4.jpg
@@ -32,7 +32,7 @@ minseok | 민석 | rminseokk | 200일 전 | 이거 당장 지워라
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 기숙사 엘리베이터
-Time: 6일 전
+Time: 6 DAYS AGO
 Likes: 965
 Saved: false
 Image: /assets/media/moonpost3_752cf6e0.jpg
@@ -47,7 +47,7 @@ hyunjun | 현준 | hyunjoon.c00 | 5일 전 | 아이스아메리카노 사러 1�
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 골목
-Time: 10일 전
+Time: 10 DAYS AGO
 Likes: 784
 Saved: false
 Image: /assets/media/moonpost4_5aa6c122.jpg
@@ -61,7 +61,7 @@ dohyeon | 도현 | dohyeon.vip | 9일 전 | 자정 넘어서 돌아다닐 거면
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 동해안 해변
-Time: 28일 전
+Time: 28 DAYS AGO
 Likes: 1340
 Saved: false
 Image: /assets/media/moonpost2_2861f898.jpg

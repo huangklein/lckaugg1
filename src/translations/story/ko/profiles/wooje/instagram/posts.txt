@@ -2,7 +2,7 @@
 
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 구시가지 비스트로 테라스
-Time: 12일 전
+Time: 12 DAYS AGO
 Likes: 86
 Saved: false
 Image: /assets/media/woojepost1_d0015f15.jpg

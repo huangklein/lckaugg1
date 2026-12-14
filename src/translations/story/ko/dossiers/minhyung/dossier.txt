@@ -1,23 +1,23 @@
 id: minhyung
-name: Lee Minhyung
+name: 이민형
 age: 24
-papel: Media & Film Senior · Party Guest
-residencia: Dorm 304 · Seongnam-ro
+role: 미디어영상학부 4학년 · 파티 참석자
+residence: 기숙사 304호 · 성남로
 attendedParty: true
-status: Dead
+status: dead
 deadFromChapter: 3
-alibi: Left Dorm 304 before nightfall; failed to return after Dohyeon's party.
-interrogationsummary: Victim — body discovered in the wooded slope behind Dohyeon's residence on Saturday morning.
-detectivenotes: Cause of death seems to be blunt trauma. Precinct archive cross-check connects Minhyung's extended family to the final 2008 murders: victims Lee Sora (33, May 9, 2008) and Lee Dohyun (45, May 16, 2008) were his paternal aunt and paternal uncle (his father's siblings, not his parents).
+alibi: 해 질 녘 기숙사 304호를 떠난 뒤 도현의 파티 이후 귀가하지 못함.
+interrogationSummary: 피해자 — 토요일 아침 도현의 자택 뒤편 숲 비탈길에서 시신으로 발견됨.
+detectiveNotes: 사인은 둔기 외상으로 추정됨. 경찰서 기록보관소 대조 결과 민형의 친척이 2008년 마지막 살인 사건들과 연결됨: 피해자 이소라(33, 2008년 5월 9일 사망)와 이도현(45, 2008년 5월 16일 사망)은 각각 민형의 고모와 큰아버지임(친부모 아님).
 
 ---
 if_dead: minhyung
 time: Oct 24 · 19:30
-title: Forensics & Post-Mortem Note
-text: Confirmed deceased near Dohyeon's villa. Time of death estimated between 00:30 and 02:30 during the party. Transit maps and his locked phone were recovered by police at the crime scene; the locked phone was later taken home by the Chief Lieutenant and destroyed before anyone ever accessed the videos on it. 
+title: 과학수사 및 부검 소견서
+text: 도현의 빌라 인근에서 사망 확인됨. 사망 추정 시각은 파티 도중인 00:30~02:30 사이. 범죄 현장에서 교통 지도와 잠긴 휴대전화가 경찰에 의해 회수되었으나, 잠긴 휴대전화는 훗날 서장이 집으로 가져갔다가 아무도 그 안의 영상을 확인하기 전에 파손됨.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 20:50
-title: 2008 Family Link — Lee Sora & Lee Dohyun (Aunt & Uncle)
-text: 2008 records show Lee Sora (poisoned May 9, 2008) was Lee Minhyung's paternal aunt and Lee Dohyun (death May 16, 2008) was his paternal uncle. Sora briefly employed the 2008 housemaid while Dohyun managed the residential building where she rented a basement room. After catching the maid stealing prescription sedatives and cash, a bitter confrontation over unpaid rent, forged work references, and threats to expose private Lee family disputes ended with Dohyun evicting her and warning neighborhood employers away—making Sora and Dohyun the final targets of the 2008 spree. 
+title: 2008년 가족 연관 — 이소라 및 이도현 (고모·큰아버지)
+text: 2008년 기록에 따르면 이소라(2008년 5월 9일 독살)는 이민형의 고모, 이도현(2008년 5월 16일 사망)은 민형의 큰아버지였음. 소라는 2008년 가사도우미를 잠시 고용했고 도현은 그녀가 반지하 방을 세 들어 살던 주거 건물을 관리하고 있었음. 가사도우미가 처방 수면제와 현금을 훔치는 것을 적발한 뒤, 체납된 월세, 위조된 경력 증명서, 이씨 집안 사생활 폭로 협박을 둘러싼 격렬한 다툼 끝에 도현이 그녀를 내쫓고 동네 고용주들에게 경고하면서 소라와 도현이 2008년 연쇄 살인의 마지막 표적이 됨.

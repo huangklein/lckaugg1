@@ -1,16 +1,16 @@
 id: sua
-name: Choi Sua
+name: 최수아
 age: 21
-papel: History Junior · Campus Witness
-residencia: Dorm 400 · North Wing
+role: 사학과 3학년 · 캠퍼스 목격자
+residence: 기숙사 400호 · 북동관
 attendedParty: false
 status: alive
-alibi: Spent Friday night studying in the Dorm 400 common lounge with hallmates; dorm keycard log confirms re-entry at 21:40 with no exit until Saturday morning.
-interrogationsummary: Close friend of Moon Hyeonjun on campus. Told officers Moon seemed rattled all week over Dorm 304 rumors and stopped meeting at the student cafe after Wednesday.
-detectivenotes: Keycard records verify alibi. Mentioned Moon avoided mentioning why he skipped Thursday classes.
+alibi: 금요일 밤 같은 층 친구들과 기숙사 400호 공용 라운지에서 공부하며 보냄; 기숙사 카드키 출입 기록상 21:40 입실 후 토요일 아침까지 외출 내역 없음.
+interrogationSummary: 캠퍼스에서 문현준과 가까운 친구 사이. 형사들에게 문이 일주일 내내 기숙사 304호 소문 때문에 불안해 보였고 수요일 이후 학생 카페 모임에도 나오지 않았다고 진술함.
+detectiveNotes: 카드키 기록으로 알리바이 확인됨. 문이 목요일 수업을 빠진 이유에 대해 언급을 피했다고 함.
 
 ---
 chapter: 4
 time: Oct 25 · 11:40
-title: Dormitory Check-In
-text: Left campus temporarily after morning classes were suspended; confirmed she had not heard directly from Moon since the previous evening.
+title: 기숙사 확인
+text: 오전 수업이 휴강된 뒤 일시적으로 캠퍼스를 떠남; 전날 저녁 이후 문으로부터 직접 연락받은 적이 없다고 확인함.

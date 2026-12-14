@@ -1,10 +1,10 @@
 id: junho
-name: Kang Junho
+name: 강준호
 age: 26
-papel: Sound Studio Engineer · Party Guest
-residencia: Gyeong-gwan Old District
+role: 사운드 스튜디오 엔지니어 · 파티 참석자
+residence: 경관시 구시가지
 attendedParty: true
 status: alive
-alibi: Wrapped an evening mixing session at 22:35, dropped by Dohyeon's villa from 23:00 until 01:10, and returned home to Old District at 01:27; studio log and dashcam footage match.
-interrogationsummary: Checked out the speaker setup on Dohyeon's terrace at Kwanghee's request. Recalled the outdoor floodlights cutting out around 01:05 right before he walked out to his car in the front driveway.
-detectivenotes: Studio client testimony, vehicle dashcam, and residential parking gate log verify alibi. Note alignment on 01:05 floodlight outage.
+alibi: 22:35에 저녁 믹싱 작업을 마치고 23:00부터 01:10까지 도현의 빌라에 들렀다가 01:27에 구시가지 집으로 돌아옴; 스튜디오 일지와 블랙박스 영상 일치.
+interrogationSummary: 광희의 부탁으로 도현의 테라스 스피커 세팅을 점검함. 앞마당 진입로에 세워둔 차로 걸어 나가기 직전인 01:05경 야외 투광등이 꺼졌던 것을 기억함.
+detectiveNotes: 스튜디오 의뢰인 증언, 차량 블랙박스, 아파트 주차장 차단기 기록으로 알리바이 검증 완료. 01:05 투광등 정전 진술 일치 주목.

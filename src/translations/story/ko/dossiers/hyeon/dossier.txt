@@ -1,10 +1,10 @@
 id: hyeon
-name: Go Hyeon
+name: 고현
 age: 23
-papel: Economics Junior · Party Guest
-residencia: Dorm 400 · South Annex
+role: 경제학과 3학년 · 파티 참석자
+residence: 기숙사 400호 · 남쪽 별관
 attendedParty: true
 status: alive
-alibi: Arrived with two Economics classmates at 22:30 and claimed he left on foot toward the bus stop at 00:50; Dorm 400 access log shows entry at 01:14.
-interrogationsummary: Stayed around the indoor bar counter all night, claiming the villa was too loud to hear anything outside along the back fence. Denied stepping out near the driveway before leaving.
-detectivenotes: Dorm swipe record confirms 01:14 arrival, but another guest's clip catches him still near the indoor bar at 01:02—leaving only 12 minutes to cross town on foot, which does not match his 00:50 departure claim. Needs follow-up on whether someone gave him a ride or he stepped out toward the side driveway earlier.
+alibi: 22:30에 경제학과 동기 두 명과 도착해 00:50경 버스 정류장을 향해 도보로 떠났다고 주장함; 기숙사 400호 출입 기록은 01:14 입실로 나타남.
+interrogationSummary: 밤새 실내 바 카운터 주변에 머물렀으며, 빌라 안이 너무 시끄러워 뒤쪽 울타리 밖 소리는 아무것도 들리지 않았다고 주장함. 떠나기 전 진입로 쪽으로 나간 적 없다고 부인함.
+detectiveNotes: 기숙사 카드 태깅 기록은 01:14 도착을 확인해 주지만, 다른 참석자의 영상에 01:02에도 실내 바 근처에 있는 모습이 찍혀 있음—도보로 시내를 가로지르기엔 12분밖에 남지 않아 00:50 출발 주장과 맞지 않음. 누군가 차를 태워줬는지 혹은 더 일찍 옆 진입로 쪽으로 나갔었는지 추가 확인 필요.

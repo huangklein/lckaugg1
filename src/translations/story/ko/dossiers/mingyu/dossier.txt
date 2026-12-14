@@ -1,19 +1,16 @@
 id: mingyu
-name: Ju Mingyu
+name: 주민규
 age: 24
-papel: Engineering Senior · Party Guest
-residencia: Dorm 500
+role: 공과대학 4학년 · 파티 참석자
+residence: 기숙사 500호
 attendedParty: true
 status: alive
-alibi: Spent most of the night by the indoor speakers and patio bar.
-interrogationsummary: Calm but distracted. Said Siwoo disappeared from the living room for at least thirty minutes after midnight.
-detectivenotes: Indirectly revealed a gap in Siwoo's timeline. Appears genuinely rattled by Minhyung's death. Mingyu’s posts he dreamed of making part of the band ‘AllStar’ but he was never accepted in. 
+alibi: 밤 대부분을 실내 스피커와 파티오 바 근처에서 보냄.
+interrogationSummary: 차분하지만 어딘가 산만한 모습. 자정 이후 시우가 거실에서 최소 30분 이상 사라졌다고 진술함.
+detectiveNotes: 시우의 동선 공백을 간접적으로 드러냄. 민형의 죽음에 진심으로 큰 충격을 받은 것으로 보임. 민규의 과거 게시물을 보면 'AllStar' 밴드의 일원이 되기를 꿈꿨으나 끝내 합류하지 못했음.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 20:18
-title: Roommate Timeline Gap
-text: Noted his roommate has been acting strange for weeks. 
-
-
-
+title: 룸메이트 동선 공백
+text: 자신의 룸메이트가 몇 주째 이상하게 행동하고 있다고 언급함.

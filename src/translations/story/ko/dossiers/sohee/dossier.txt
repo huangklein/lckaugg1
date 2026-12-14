@@ -1,10 +1,10 @@
 id: sohee
-name: Oh Sohee
+name: 오소희
 age: 26
-papel: Dental Clinic Coordinator · Party Guest
-residencia: Gyeong-gwan Central 
+role: 치과 코디네이터 · 파티 참석자
+residence: 경관시 중심가
 attendedParty: true
 status: alive
-alibi: Stopped by Dohyeon's villa between 22:00 and 23:45 before heading home early for a Saturday morning shift; apartment elevator camera logged her arrival at 00:08.
-interrogationsummary: Left before midnight and saw no disturbance, though she noticed Kwanghee repeatedly checking his phone by the kitchen counter.
-detectivenotes: Departed well ahead of the critical incident window; verified by residential CCTV.
+alibi: 토요일 오전 근무를 위해 일찍 귀가하기 전 22:00부터 23:45까지 도현의 빌라에 잠시 들름; 아파트 엘리베이터 CCTV에 00:08 귀가 기록 확인.
+interrogationSummary: 자정 전에 귀가해 별다른 소란을 보지 못했으나, 주방 카운터 옆에서 광희가 휴대전화를 반복해서 확인하는 모습은 눈여겨보았다고 함.
+detectiveNotes: 핵심 사건 발생 시간대보다 훨씬 앞서 귀가함; 주거지 CCTV로 검증 완료.

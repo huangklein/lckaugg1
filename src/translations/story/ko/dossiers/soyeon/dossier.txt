@@ -1,22 +1,22 @@
 id: soyeon
-name: Kang Soyeon
+name: 강소연
 age: 21
-papel: Fine Arts Senior · Party Guest
-residencia: Dorm 502 
+role: 순수미술학과 4학년 · 파티 참석자
+residence: 기숙사 502호
 attendedParty: true
 status: alive
-alibi: Arrived at Dohyeon's villa around 22:30 with her sketchbook club friends; shared a taxi back to Dorm 500 at 01:05.
-interrogationsummary: Stated she stepped onto the rear terrace for air around 23:50 and noticed Siwoo arguing quietly near the coat hall before walking outside. Confirmed the side garden gate latch had been tied open earlier for smoking guests.
-detectivenotes: Consistent with taxi receipt timestamp. Follow up on whether anyone followed Minhyung toward the rear hedge after 00:30.
+alibi: 스케치북 동아리 친구들과 22:30경 도현의 빌라에 도착해 01:05에 합승 택시를 타고 기숙사 500호로 귀가함.
+interrogationSummary: 23:50경 바람을 쐬러 뒤쪽 테라스에 나갔다가 외투 보관 복도 근처에서 시우가 나지막이 다투다 밖으로 걸어 나가는 것을 보았다고 진술함. 흡연하는 손님들을 위해 옆 정원 문 걸쇠가 미리 묶여 열려 있었음을 확인함.
+detectiveNotes: 택시 영수증 시각과 일치함. 00:30 이후 뒤쪽 생울타리 쪽으로 민형을 따라간 사람이 있는지 추적 조사 필요.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 21:10
-title: Terrace Timeline Statement
-text: Provided a time-stamped photo taken from the upstairs balcony at 23:44 showing Minhyung standing near the patio speaker before the music cut briefly.
+title: 테라스 타임라인 진술
+text: 음악이 잠시 끊기기 직전인 23:44에 위층 발코니에서 촬영한 사진(타임스탬프 포함)을 제공했으며, 사진 속에 파티오 스피커 옆에 서 있는 민형의 모습이 담겨 있음.
 
 ---
 chapter: 4
 time: Oct 25 · 11:20
-title: Dorm 500 Check-In
-text: Reported seeing extra campus patrol cars parked outside Dorm 500 after news of the Chief Lieutenant's murder broke; planning to stay indoors with roommates.
+title: 기숙사 500호 점검
+text: 서장 살해 사건 뉴스가 보도된 뒤 기숙사 500호 밖에 추가 캠퍼스 순찰차가 배치된 것을 목격했다고 보고함; 룸메이트들과 실내에 머무를 예정.

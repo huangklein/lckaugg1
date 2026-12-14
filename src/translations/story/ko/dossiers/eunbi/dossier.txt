@@ -1,16 +1,16 @@
 id: eunbi
-name: Kwon Eunbi
+name: 권은비
 age: 22
-papel: Psychology Junior · Campus Resident
-residencia: Dorm 600 · Riverside Annex
+role: 심리학과 3학년 · 기숙사 거주자
+residence: 기숙사 600호 · 리버사이드 별관
 attendedParty: false
 status: alive
-alibi: Stayed in Dorm 600 all night on a video call with family; roommate corroborated she never left the floor.
-interrogationsummary: Acquainted with Moon Hyeonjun through general-education seminars. Contacted campus security after seeing police tape near the upper dorm path Saturday morning.
-detectivenotes: Routine witness check complete; no link to the villa gathering.
+alibi: 밤새 기숙사 600호에서 가족과 영상 통화를 하며 머무름; 룸메이트가 복도를 나간 적 없음을 증언함.
+interrogationSummary: 교양 세미나를 통해 문현준과 안면이 있음. 토요일 아침 위쪽 기숙사 길 근처에 경찰 폴리스 라인이 쳐진 것을 보고 캠퍼스 경비실에 연락함.
+detectiveNotes: 일상적인 참고인 조사 완료; 빌라 모임과 연관성 없음.
 
 ---
 chapter: 4
 time: Oct 25 · 13:50
-title: Campus Departure Notice
-text: Packed belongings at Dorm 600 after family insisted she return home until checkpoints along Seongnam-ro clear.
+title: 캠퍼스 퇴거 통지
+text: 성남로 일대의 검문이 해제될 때까지 집으로 돌아오라는 가족의 거듭된 요청에 따라 기숙사 600호 짐을 꾸림.

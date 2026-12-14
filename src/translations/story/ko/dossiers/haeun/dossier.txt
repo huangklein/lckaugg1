@@ -1,22 +1,22 @@
 id: haeun
-name: Jang Haeun
+name: 장하은
 age: 28
-papel: Film Lab Assistant · Editing Cohort
-residencia: Dorm 600 · Riverside Annex
+role: 영화 연구실 조교 · 편집 팀
+residence: 기숙사 600호 · 리버사이드 별관
 attendedParty: false
 status: alive
-alibi: Worked late inside the campus editing lab until 22:15 before returning directly to Dorm 600; campus lab sign-out sheet and dorm card reader match.
-interrogationsummary: Collaborated with Lee Minhyung on film coursework. Told detectives Minhyung had been distracted since reading news alerts about the AllStar reopening and stayed quiet in lab sessions.
-detectivenotes: Lab access and dorm logs verified.
+alibi: 22:15까지 캠퍼스 편집실에서 야간 작업을 한 뒤 기숙사 600호로 곧장 귀가함; 연구실 퇴실 기록 및 기숙사 카드키 기록 일치.
+interrogationSummary: 영화 전공 수업에서 이민형과 협업함. 형사들에게 민형이 AllStar 사건 재수사 뉴스 알림을 본 이후 줄곧 산만한 모습이었고 실습 시간에도 말수가 줄었다고 진술함.
+detectiveNotes: 연구실 출입 및 기숙사 출입 기록 검증 완료.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 22:20
-title: Film Lab Workstation Note
-text: Handed over Minhyung's external scratch drive slot reservation sheet, confirming he last logged off campus editing bay #4 at 18:10 on Friday.
+title: 영화 연구실 작업대 메모
+text: 민형의 외장 스크래치 드라이브 슬롯 예약 시트를 제출했으며, 금요일 18:10에 캠퍼스 4번 편집실에서 마지막으로 로그오프한 사실이 확인됨.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 22:28
-title: Colleague Statement — Jinseong & Minhyung Feud
-text: As a fellow Media & Lab colleague, Haeun noted that Park Jinseong and Lee Minhyung had a serious grudge following a group project that fell apart earlier in the semester. According to her, it started as a petty argument that escalated until the two stopped speaking to each other altogether—and later turned ugly after a plagiarism accusation surfaced on another assignment.
+title: 동료 진술 — 진성과 민형의 불화
+text: 미디어 연구실 동료인 하은은 학기 초 조별 과제가 무산된 이후 박진성과 이민형 사이에 깊은 앙금이 있었다고 언급함. 그녀에 따르면 사소한 말다툼으로 시작해 두 사람이 아예 말을 섞지 않게 되었고, 이후 다른 과제에서 표절 시비가 불거지며 관계가 험악해졌다고 함.

@@ -1,10 +1,10 @@
 id: yeonwoo
-name: Shin Yeonwoo
+name: 신연우
 age: 22
-papel: Fine Arts Junior · Party Guest
-residencia: Dorm 500 · East Courtyard
+role: 순수미술학과 3학년 · 파티 참석자
+residence: 기숙사 500호 · 동쪽 안뜰
 attendedParty: true
 status: alive
-alibi: Arrived at 22:40 and departed at 01:10 with two Dorm 500 hallmates; campus gate log places her cab inside university grounds at 01:26.
-interrogationsummary: Said the villa hallway grew unusually quiet around 00:30 when guests moved downstairs toward the pool speakers, leaving the upper landing empty.
-detectivenotes: Campus gate CCTV corroborates return time.
+alibi: 22:40에 도착해 01:10에 기숙사 500호 같은 층 친구 두 명과 함께 떠남; 교문 출입 기록상 01:26 캠퍼스 부지 내 택시 진입 확인됨.
+interrogationSummary: 00:30경 손님들이 수영장 스피커 쪽 아래층으로 내려가면서 위층 계단참이 비어 빌라 복도가 유난히 조용해졌다고 진술함.
+detectiveNotes: 교문 CCTV가 귀가 시각을 뒷받침함.

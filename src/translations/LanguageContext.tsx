@@ -1,6 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { Language } from './types';
-import { applyDomTranslations } from './translateDom';
+import { applyDomTranslations, syncReadOnlyTextareas } from './translateDom';
 import { setActiveStoryLanguage } from './storyLoader';
 
 const STORAGE_KEY = 'gyeonggwan_language';
@@ -61,11 +61,31 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({
     if (language === 'en') return;
 
     let rafId: number | null = null;
+    let typingRafId: number | null = null;
+
+    const runTypingSync = () => {
+      typingRafId = null;
+      if (syncReadOnlyTextareas(root, language)) {
+        typingRafId = window.requestAnimationFrame(runTypingSync);
+      }
+    };
+
+    const ensureTypingLoop = () => {
+      if (typingRafId === null && root.querySelector('textarea[readonly]')) {
+        typingRafId = window.requestAnimationFrame(runTypingSync);
+      }
+    };
+
+    ensureTypingLoop();
+
     const observer = new MutationObserver(() => {
+      syncReadOnlyTextareas(root, language);
+      ensureTypingLoop();
       if (rafId !== null) return;
       rafId = window.requestAnimationFrame(() => {
         rafId = null;
         applyDomTranslations(root, language);
+        ensureTypingLoop();
       });
     });
 
@@ -73,12 +93,17 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({
       childList: true,
       subtree: true,
       characterData: true,
+      attributes: true,
+      attributeFilter: ['readonly', 'style'],
     });
 
     return () => {
       observer.disconnect();
       if (rafId !== null) {
         window.cancelAnimationFrame(rafId);
+      }
+      if (typingRafId !== null) {
+        window.cancelAnimationFrame(typingRafId);
       }
     };
   }, [language]);

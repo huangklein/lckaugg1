@@ -1,10 +1,10 @@
 id: minji
-name: Im Minji
+name: 임민지
 age: 24
-papel: Nursing Senior · Party Guest
-residencia: Dorm 600 · Riverside Annex
+role: 간호학과 4학년 · 파티 참석자
+residence: 기숙사 600호 · 리버사이드 별관
 attendedParty: true
 status: alive
-alibi: Arrived at Dohyeon's villa around 22:15 with Kwanghee's club circle and left at 00:40; convenience store CCTV near Dorm 600 logged her at 01:02.
-interrogationsummary: Told officers the patio lights flickered off earlier than usual and remembered Kwanghee joking that nobody could sneak past a hundred guests at the villa.
-detectivenotes: Store CCTV and Dorm 600 keycard verify return before 01:15.
+alibi: 22:15경 광희의 동아리 모임과 함께 도현의 빌라에 도착해 00:40에 떠남; 기숙사 600호 근처 편의점 CCTV에 01:02 찍힘.
+interrogationSummary: 평소보다 일찍 파티오 조명이 꺼졌다고 진술했으며, 광희가 빌라에 손님이 백 명이나 있는데 아무도 몰래 숨어들 수 없을 거라고 농담했던 것을 기억함.
+detectiveNotes: 편의점 CCTV와 기숙사 600호 카드키로 01:15 이전 귀가 확인됨.

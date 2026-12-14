@@ -1,10 +1,10 @@
 id: jisu
-name: Ahn Jisu
+name: 안지수
 age: 24
-papel: Literature Senior · Party Guest
-residencia: Seongnam-ro · Apt 204
+role: 국문학과 4학년 · 파티 참석자
+residence: 성남로 · 204호
 attendedParty: true
 status: alive
-alibi: Arrived at Dohyeon's villa around 22:25 with graduate peers and walked back down to Main Avenue at 00:55 to catch a cab; smart-lock audit logs her apartment entry at 01:14.
-interrogationsummary: Former high school upperclassman of several Old District guests. Stated she stayed near the dining bar all evening and noticed Dohyeon's hired guards never patrolled behind the pool terrace.
-detectivenotes: Smart-lock audit (01:14) and cab fare timestamp corroborate alibi.
+alibi: 22:25경 대학원 동기들과 도현의 빌라에 도착했고, 00:55에 택시를 잡으러 큰길로 걸어 나감; 스마트 도어록 출입 기록상 01:14 아파트 귀가 확인.
+interrogationSummary: 구시가지 출신 참석자 여러 명의 고교 선배. 저녁 내내 다이닝 바 근처에 머물렀으며 도현이 고용한 경비원들이 수영장 테라스 뒤쪽은 전혀 순찰하지 않는 것을 눈치챘다고 진술함.
+detectiveNotes: 스마트 도어록 출입 기록(01:14)과 택시 요금 결제 시각이 알리바이를 뒷받침함.

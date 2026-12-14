@@ -1,23 +1,23 @@
 id: jaehyuck
-name: Jaehyuk
+name: 재혁
 age: 27
-papel: Residence Nurse
-residencia: Seongnam Residential Block
+role: 방문 간호사
+residence: 성남 주거 구역
 attendedParty: true
 status: alive
-alibi: Stopped by Dohyeon's party briefly before walking home to check on Suhwan and Grandma.
-interrogationsummary: Calm and polite with officers. Nearly every witness at the station confirmed seeing or speaking with him without conflict.
-detectivenotes: Appears to be friends with everyone across the neighborhood despite bitter rivalries among other attendees (notably Siwoo).
+alibi: 수환과 할머니를 살피러 걸어서 귀가하기 전 도현의 파티에 잠시 들름.
+interrogationSummary: 경찰들에게 차분하고 예의 바른 태도. 경찰서에 출석한 거의 모든 목격자들이 별다른 마찰 없이 그를 보거나 대화했다고 확인함.
+detectiveNotes: 다른 참석자들 사이의 날 선 신경전(특히 시우)에도 불구하고 동네 전체 사람들과 두루 친한 것으로 보임.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 20:05
-title: Witness Cross-Check
-text: Several attendees don't recall his presence at the party.
+title: 목격자 교차 확인
+text: 일부 참석자들은 그가 파티에 있었던 것을 기억하지 못함.
 
 ---
 chapter: 7
 trigger: ch7_minseok_statement
 time: Oct 27 · 10:05
-title: Ch. 07 Update — Sunday Night Argument
-text: Minseok testified that Jaehyuk was inside the Seongnam house living room with Kwanghee on Sunday evening, triggering an ugly fight between both Jaehyuk and Kyu against Kwanghee over an undisclosed relationship. Left shortly afterward with Jung Jihoon following him out.
+title: 7장 업데이트 — 일요일 밤의 다툼
+text: 민석은 일요일 저녁 재혁이 광희와 성남 집 거실에 함께 있었으며, 알려지지 않은 관계 문제로 재혁과 규가 광희를 상대로 험악한 다툼을 벌였다고 증언함. 직후 정지훈이 뒤따라 나가는 가운데 집을 떠남.

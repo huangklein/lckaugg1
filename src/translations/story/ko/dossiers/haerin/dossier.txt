@@ -1,10 +1,10 @@
 id: haerin
-name: Bae Haerin
+name: 배해린
 age: 24
-papel: Boutique Café Manager · Party Guest
-residencia: Gyeong-gwan Old District
+role: 부티크 카페 매니저 · 파티 참석자
+residence: 경관시 구시가지
 attendedParty: true
 status: alive
-alibi: Closed her Commercial Street café at 22:30, arrived at Dohyeon's villa around 23:05, and took a metered cab back to Old District at 01:12; card receipt and apartment keypad confirm arrival at 01:29.
-interrogationsummary: Knows Dohyeon and Kwanghee as weekend regulars. Told officers the driveway entrance was chaotic around midnight and recalled Kwanghee stepping outside onto the porch twice to answer calls.
-detectivenotes: Café alarm log (22:34), taxi receipt, and apartment entry PIN (01:29) verify full timeline.
+alibi: 22:30에 번화가 카페 영업을 마감한 뒤 23:05경 도현의 빌라에 도착했고, 01:12에 미터기 택시를 타고 구시가지로 귀가함; 카드 영수증과 아파트 공동현관 비밀번호 기록상 01:29 도착 확인.
+interrogationSummary: 도현과 광희를 주말 단골손님으로 알고 있음. 자정 무렵 진입로 입구가 혼잡했으며, 광희가 전화를 받으러 현관 계단 밖으로 두 차례 나가는 것을 보았다고 진술함.
+detectiveNotes: 카페 보안 알람 기록(22:34), 택시 영수증, 아파트 출입 기록(01:29)으로 전체 동선 검증 완료.

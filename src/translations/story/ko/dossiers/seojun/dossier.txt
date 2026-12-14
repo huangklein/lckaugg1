@@ -1,16 +1,16 @@
 id: seojun
-name: Cho Seojun
+name: 조서준
 age: 23
-papel: Media & Film Junior · Party Guest
-residencia: Dorm 400 · North Wing
+role: 미디어영상학부 3학년 · 파티 참석자
+residence: 기숙사 400호 · 북동관
 attendedParty: false
 status: alive
-alibi: Spent Friday evening at Dorm 400 rendering project footage with roommates; dorm turnstile records show no exits after 20:15.
-interrogationsummary: Classmate of Lee Minhyung and Shin Geumjae in morning lectures. Noted Minhyung abruptly stopped attending casual coffee meetups after Thursday afternoon.
-detectivenotes: Campus dorm records confirm alibi.
+alibi: 금요일 저녁 기숙사 400호에서 룸메이트들과 과제 영상을 렌더링하며 보냄; 기숙사 게이트 기록상 20:15 이후 외출 내역 없음.
+interrogationSummary: 오전 강의에서 이민형 및 신금재와 같은 수업을 들음. 민형이 목요일 오후 이후 평상시 갖던 커피 모임에 갑자기 나오지 않기 시작했다고 진술함.
+detectiveNotes: 교내 기숙사 출입 기록으로 알리바이 확인됨.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 22:35
-title: Equipment Cage Record
-text: Confirmed Minhyung checked out a spare handheld audio recorder on Thursday afternoon and never returned it to the Media Dept equipment cage.
+title: 기자재 대여실 기록
+text: 민형이 목요일 오후에 여분 휴대용 음성 녹음기를 대여해 갔으나 미디어학과 기자재 대여실에 반납하지 않았음이 확인됨.

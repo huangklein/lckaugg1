@@ -1,10 +1,10 @@
 id: jiu
-name: Jeon Jiu
+name: 전지우
 age: 28
-papel: Arts Senior · Party Guest
-residencia: Gyeong-gwan Old District
+role: 조형예술학과 4학년 · 파티 참석자
+residence: 경관시 구시가지
 attendedParty: false
 status: alive
-alibi: Remained at her Old District residence after closing the municipal gallery exhibition hall at 20:00; alarm disarm logs and neighbor sightings confirm she stayed home.
-interrogationsummary: Supervised studio showcases where Fine Arts and Media students occasionally overlapped with Dohyeon's crowd. Had no contact with any attendees on Friday night.
-detectivenotes: Verified gallery alarm log and residential alibi.
+alibi: 20:00에 시립 갤러리 전시관 문을 닫은 뒤 구시가지 자택에 머무름; 보안 경보 해제 기록 및 이웃 목격담으로 재택 확인.
+interrogationSummary: 순수미술 및 미디어 전공 학생들이 도현의 무리와 가끔 겹치던 스튜디오 전시를 총괄함. 금요일 밤 어떤 참석자와도 연락한 적 없음.
+detectiveNotes: 갤러리 보안 경보 기록 및 자택 알리바이 검증 완료.

@@ -1,10 +1,10 @@
 id: yeji
-name: Hwang Yeji
+name: 황예지
 age: 25
-papel: Autonomous Hairstylist · Party Guest
-residencia: Gyeong-gwan Old District
+role: 프리랜서 헤어스타일리스트 · 파티 참석자
+residence: 경관시 구시가지
 attendedParty: true
 status: alive
-alibi: Attended the villa gathering from 22:30 until 00:55; called a rideshare from the main gate and paid via app at 01:02.
-interrogationsummary: Recalled seeing Siwoo and Dohyeon step away from the music deck around midnight and noted that a side gate behind the hedges was left propped open with a brick.
-detectivenotes: Rideshare dispatch confirms pickup at main avenue outside the villa at 01:02.
+alibi: 22:30부터 00:55까지 빌라 모임에 참석함; 정문에서 호출 차량을 불러 01:02 앱으로 결제함.
+interrogationSummary: 자정 무렵 시우와 도현이 음악 데크에서 자리를 비우는 것을 보았으며, 생울타리 뒤편 옆문이 벽돌로 괴어 열린 채로 방치되어 있었던 점을 언급함.
+detectiveNotes: 호출 차량 배차 기록상 01:02 빌라 밖 큰길에서 탑승한 것이 확인됨.

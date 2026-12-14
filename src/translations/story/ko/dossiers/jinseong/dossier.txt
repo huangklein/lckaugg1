@@ -1,54 +1,54 @@
 id: jinseong
-name: Park Jinseong
+name: 박진성
 age: 28
-papel: Media & Film Senior · Party Guest
-residencia: Dorm 303
+role: 미디어영상학부 4학년 · 파티 참석자
+residence: 기숙사 303호
 attendedParty: true
 status: alive
-alibi: Attended Dohyeon's villa party as a friend of Kwanghee, Siwoo, and Dohyeon. In his formal statement, Jinseong insisted he stayed inside the main living room for the entire party before walking back to Dorm 303—however, videos submitted by other guests show repeated pans of the living room with Jinseong nowhere in frame.
-interrogationsummary: Brought in during the AllStar band arson-homicide investigation after officers flagged a pattern of X activity showing an intense fixation on AllStar—repeatedly complaining about their excessive rehearsal noise and posting that he hated the band so much he would set them on fire if he could. Jinseong openly confessed he tweeted it, adding flatly that if he were actually going to burn or kill someone, he sure wouldn't put on a bunny suit to do it. Maintained the same blunt, unbothered demeanor when questioned about Dohyeon's party and insisted he never left the living room.
-detectivenotes: 28-year-old university student living right next door to Lee Sanghyeok in Dorm 303. Other students describe him as strange and aloof, though not a bad person. Very close to Kwanghee, Dohyeon, and especially Son Siwoo—the two are constantly seen together around campus. His X timeline reflects an outspoken obsession with hating the AllStar band's noise. Flagged discrepancy: his claim of staying in the living room all night is directly contradicted by guest videos showing the room empty of him for long stretches. Also flagged: a prior campus feud with Lee Minhyung reported by a Media & Lab colleague (see Jang Haeun's file). Archive cross-checks link his extended family to 2008 victims Park Daehyun (42) and Park Jiyeon (39)—his paternal uncle and aunt (not his parents).
+alibi: 광희, 시우, 도현의 친구 자격으로 도현의 빌라 파티에 참석함. 공식 진술서에서 진성은 파티 내내 메인 거실 안에 머물다가 기숙사 303호로 걸어 돌아왔다고 주장했으나, 다른 참석자들이 제출한 영상들에서는 거실 전체가 찍힌 화면 어디에도 진성의 모습이 보이지 않음.
+interrogationSummary: AllStar 밴드 방화·살인 사건 수사 도중, 밴드의 과도한 합주 소음에 불만을 품고 할 수만 있다면 불을 질러버리고 싶을 정도로 싫어한다는 X 게시물이 다수 포착되어 참고인 소환됨. 진성은 자신이 트윗을 올린 사실을 순순히 인정하면서도, 실제로 누군가를 태우거나 죽일 작정이었다면 토끼 탈을 쓰고 하진 않았을 거라고 무덤덤하게 답함. 도현의 파티에 대해서도 시종일관 무심하고 직설적인 태도를 유지하며 거실을 떠난 적 없다고 주장함.
+detectiveNotes: 기숙사 303호에서 이상혁의 바로 옆방에 거주하는 28세 대학생. 다른 학생들은 그를 기이하고 무뚝뚝하지만 나쁜 사람은 아니라고 묘사함. 광희, 도현, 그리고 특히 손시우와 매우 가까워 캠퍼스 안팎에서 늘 함께 목격됨. 그의 X 타임라인에는 AllStar 밴드 소음에 대한 노골적인 혐오와 집착이 드러나 있음. 모순점 포착: 밤새 거실에 있었다는 주장과 달리 참석자들의 영상 속 거실에서는 장시간 모습이 보이지 않음. 추가 확인 사항: 미디어 연구실 동료가 제보한 이민형과의 과거 캠퍼스 불화 (장하은 파일 참조). 기록 보관소 대조 결과 친척이 2008년 피해자 박대현(42) 및 박지연(39)과 연결됨—그의 큰아버지와 큰어머니임(친부모 아님).
 
 ---
 if_dead: minhyung
 time: Oct 24 · 20:50
-title: 2008 Family Link — Park Daehyun & Park Jiyeon (Uncle & Aunt)
-text: Gyeong-gwan 2008 case files identify Park Daehyun (killed May 7, 2008) as Park Jinseong's paternal uncle and Park Jiyeon (killed May 14, 2008) as his aunt by marriage. The 2008 housemaid worked live-in domestic shifts at their home in 2007–2008 and carried on a secret affair with Uncle Daehyun. When Aunt Jiyeon discovered the affair, violent fights erupted—Jiyeon publicly humiliated the maid and threw her out without pay while Daehyun cut her off to protect the family name. Jinseong frequently stayed at their house as a child before both relatives were killed a week apart.
+title: 2008년 가족 연관 — 박대현 및 박지연 (큰아버지·큰어머니)
+text: 경관 2008년 사건 파일은 박대현(2008년 5월 7일 피살)을 박진성의 친할아버지 계열 큰아버지로, 박지연(2008년 5월 14일 피살)을 큰어머니로 기록하고 있음. 2008년 당시 가사도우미가 2007~2008년 이들의 집에서 입주 근무를 하며 큰아버지 대현과 비밀리에 불륜 관계를 맺었음. 큰어머니 지연이 이를 알아채자 격렬한 다툼이 벌어졌고, 지연이 공개적으로 모욕을 주며 임금 없이 내쫓는 동안 대현은 가문 체면을 지키기 위해 그녀를 내침. 진성은 두 친척이 일주일 간격으로 살해되기 전 어린 시절 이들의 집에서 자주 머물렀음.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 21:55
-title: Party Video Discrepancy — Missing from Living Room
-text: Cross-checking his statement against short phone videos submitted by other party guests (including Baek Chaewon's clips and wide shots of the main speakers) revealed that despite Jinseong swearing he remained in the living room throughout the entire night, he does not appear in a single clip recorded between 23:20 and 00:45. Investigators have not yet placed where he actually moved during that window.
+title: 파티 영상 모순 — 거실에서 행방불명
+text: 다른 파티 참석자들이 제출한 짧은 휴대전화 영상(백채원의 영상 및 메인 스피커 쪽 광각 촬영본 포함)과 진술을 대조한 결과, 진성이 밤새 거실에 있었다고 장담했음에도 23:20~00:45 사이 촬영된 단 하나의 영상에서도 포착되지 않음. 수사팀은 해당 시간대 그의 실제 이동 경로를 아직 파악하지 못함.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 22:25
-title: Media & Lab Feud with Lee Minhyung
-text: Film Lab assistant Jang Haeun flagged a bitter falling-out between Park Jinseong and Lee Minhyung after a group media project went sideways earlier in the year. What began as a petty argument escalated until the two stopped speaking completely—followed by a plagiarism accusation filed over a separate assignment.
+title: 이민형과의 미디어 연구실 불화
+text: 영화 연구실 조교 장하은은 올해 초 조별 미디어 프로젝트가 틀어진 뒤 박진성과 이민형 사이에 험악한 불화가 있었다고 제보함. 사소한 언쟁으로 시작해 두 사람이 아예 말을 섞지 않을 정도로 악화되었고, 이후 별도의 과제에서 표절 고발까지 이어짐.
 
 ---
 chapter: 4
 trigger: ch4_hyunjun_clue
 time: Oct 25 · 09:05
-title: Dorm 303 Neighbor & Siwoo Sighting
-text: Cross-checks confirm Park Jinseong and Son Siwoo are nearly inseparable around off-campus spots and Dorm 303's alley. Despite sharing a hallway wall with Dorm 304, Jinseong rarely interacts with Hyunjoon or Moon and keeps his headphones on around the dorm.
+title: 기숙사 303호 이웃 및 시우 목격
+text: 교차 확인 결과 박진성과 손시우는 학교 밖과 기숙사 303호 골목 일대에서 거의 늘 붙어 다님. 기숙사 304호와 복도 벽을 맞대고 있음에도 진성은 현준이나 문과 거의 어울리지 않으며 기숙사 주변에서 늘 헤드폰을 쓰고 다님.
 
 ---
 chapter: 7
 trigger: ch7_minseok_statement
 time: Oct 27 · 10:20
-title: Reaction to Kwanghee's Disappearance
-text: Campus witnesses spotted Jinseong sitting alone on the steps outside Dorm 303 for hours after word spread that Kwanghee was missing. Declined to speak to reporters, though he checked in repeatedly with Siwoo.
+title: 광희 실종 소식에 대한 반응
+text: 광희가 실종되었다는 소식이 퍼진 뒤, 캠퍼스 목격자들은 진성이 기숙사 303호 밖 계단에 몇 시간 동안 홀로 앉아 있는 것을 보았다고 함. 기자들의 질문에는 응하지 않았으나 시우와는 계속해서 연락을 주고받음.
 
 ---
 chapter: 8
 time: Oct 28 · 13:10
-title: Dorm 303 Adjacent Hallway Check
-text: Following Moon Hyeonjun's precinct report about seeing the Bunny Killer through the window trying to get into Dorm 304, patrol logs note Park Jinseong was inside Dorm 303 wearing headphones and saw no one near the side entrance.
+title: 기숙사 303호 인접 복도 확인
+text: 문현준이 창문을 통해 토끼 살인범이 기숙사 304호로 들어오려 하는 것을 보았다고 경찰서에 신고한 뒤, 순찰 일지에는 박진성이 303호 안에서 헤드폰을 쓰고 있어 옆 출입구 근처에서 아무도 보지 못했다고 기록됨.
 
 ---
 if_dead: jinseong
 time: Nov 1 · 07:30
-title: Found Deceased in the Woods
-text: Discovered dead inside the woods on the morning of November 1st after the chaos of October 31st. Preliminary examination attributes his death to a fatal wound—contrasting sharply with Park Dohyeon's fall-induced blunt trauma and leading investigators to doubt the killer is acting alone.
+title: 숲에서 사망한 채 발견
+text: 10월 31일 밤의 대혼란 이후 11월 1일 오전 숲속에서 숨진 채 발견됨. 예비 검시 결과 사인은 치명상으로 나타났으며, 이는 박도현의 추락으로 인한 둔기 외상과 극명히 대비되어 수사팀이 단독 범행 여부에 의문을 품게 됨.

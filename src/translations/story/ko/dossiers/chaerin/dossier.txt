@@ -1,10 +1,10 @@
 id: chaerin
-name: Lim Chaerin
+name: 임채린
 age: 23
-papel: Communications Senior · Party Guest
-residencia: Dorm 500 · East Courtyard
+role: 언론홍보학과 4학년 · 파티 참석자
+residence: 기숙사 500호 · 동쪽 안뜰
 attendedParty: true
 status: alive
-alibi: Attended the villa gathering from 22:00 to 00:45; Uber receipt confirm entry at 01:04.
-interrogationsummary: Confirmed Dohyeon had hired two guards solely for the main driveway entrance while guests freely used the garden smoking area.
-detectivenotes: Receipt and dorm scan align. No suspicious contact reported after leaving the villa.
+alibi: 22:00부터 00:45까지 빌라 모임에 참석했으며, 우버 영수증상 01:04 귀가 확인됨.
+interrogationSummary: 도현이 정문 진입로에만 경비 두 명을 고용했고, 손님들은 정원 흡연 구역을 자유롭게 드나들었다고 진술함.
+detectiveNotes: 영수증과 기숙사 출입 기록이 일치함. 빌라를 떠난 후 수상한 접촉 보고 없음.

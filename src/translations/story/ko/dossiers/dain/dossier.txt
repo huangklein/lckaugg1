@@ -1,10 +1,10 @@
 id: dain
-name: Jung Dain
+name: 정다인
 age: 20
-papel: Literature Junior · Party Guest
-residencia: Dorm 400 · North Wing
+role: 문예창작학과 3학년 · 파티 참석자
+residence: 기숙사 400호 · 북동관
 attendedParty: true
 status: alive
-alibi: Arrived at Dohyeon's villa around 22:20 with lower-division classmates and claimed she rode a shared taxi back to Dorm 400 at 00:50.
-interrogationsummary: Told officers guests were crowding the living room speakers around midnight and remembered seeing someone tall in a dark coat slip past the side hall without greeting anyone.
-detectivenotes: Conflicting alibi: her roommate's taxi app receipt shows the shared ride was not hailed until 01:28, leaving nearly 40 minutes unaccounted for. When briefly reached by phone, Dain changed her story to say she stepped outside to wait near the dark side garden.
+alibi: 22:20경 학과 후배들과 도현의 빌라에 도착해 00:50에 합승 택시를 타고 기숙사 400호로 돌아갔다고 주장함.
+interrogationSummary: 자정 무렵 손님들이 거실 스피커 주변에 몰려 있었고, 키가 크고 어두운 코트를 입은 누군가가 아무에게도 인사하지 않고 옆 복도를 스쳐 지나가는 걸 보았다고 진술함.
+detectiveNotes: 알리바이 모순: 룸메이트의 택시 앱 영수증에 따르면 합승 택시는 01:28까지 호출되지 않아 약 40분의 공백이 발생함. 전화 통화 시 다인은 어두운 옆 정원 근처에서 기다리러 밖으로 나갔었다고 진술을 번복함.

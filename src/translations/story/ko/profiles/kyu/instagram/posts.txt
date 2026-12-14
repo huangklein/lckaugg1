@@ -2,7 +2,7 @@
 
 Chapter: 15
 Location: 경관시
-Time: 2시간 전
+Time: 2 HOURS AGO
 Likes: 384
 Saved: false
 Image: /assets/media/hyukkyuinstapostthisyear..._16a81fb5.jpg
@@ -15,7 +15,7 @@ jihoon | 지훈 | jihoonjjjj | 52분 전 | 코트 주머니에 또 간식 들고
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 
-Time: 200일 전
+Time: 200 DAY AGO
 Likes: 318
 Saved: false
 Image: /assets/media/hykkyupost2_cd36d226.jpg
@@ -27,7 +27,7 @@ minseok | 민석 | rminseokk | 20시간 전 | ㅋㅋ
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 
-Time: 90일 전
+Time: 90 DAYS AGO
 Likes: 184
 Saved: false
 Image: /assets/media/hyukkyupost1_3674395a.jpg
@@ -39,7 +39,7 @@ minseok | 민석 | rminseokk | 90일 전 | 나다아아
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 골목
-Time: 40일 전
+Time: 40 DAYS AGO
 Likes: 152
 Saved: false
 Image: /assets/media/hyukkyupost2_13296d45.jpg
@@ -52,7 +52,7 @@ minseok | 민석 | rminseokk | 40일 전 | 언제나 형 생각뿐이지.
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 애견 카페 테라스
-Time: 21일 전
+Time: 21 DAYS AGO
 Likes: 247
 Saved: false
 Image: /assets/media/hyukkyupost_3fd6ee40.jpg
@@ -64,7 +64,7 @@ Comments:
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 
-Time: 15일 전
+Time: 15 DAYS AGO
 Likes: 291
 Saved: false
 Image: /assets/media/hyukkyupost4_ee2beae1.jpg
@@ -75,7 +75,7 @@ Comments:
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 
-Time: 4일 전
+Time: 4 DAYS AGO
 Likes: 236
 Saved: false
 Image: /assets/media/hyukkyupost5_f4556149.jpg

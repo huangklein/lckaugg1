@@ -2,7 +2,7 @@
 
 Chapter: 14
 Location: 경관시
-Time: 25분 전
+Time: 25m
 Likes: 1184
 Saved: false
 Images: /assets/media/image_c1438d7d.png, /assets/media/image_02352493.png, /assets/media/image_80d9e50a.png, /assets/media/image_57904190.png, /assets/media/image_5f7fc81a.png, /assets/media/image_5b83466f.png, /assets/media/image_6ee9e518.png, /assets/media/image_4bae68a2.png, /assets/media/image_5e3a7622.png
@@ -27,7 +27,7 @@ mingyu | 민규 | lastfmrobbott | 3분 전 | 우리 중 누구도 그들을 잊�
 ---
 Chapter: 9
 Location: 
-Time: 18분 전
+Time: 18 MINUTES AGO
 Likes: 214
 Saved: false
 Image: /assets/media/9ac0b778907103c0afe4df6f5aba9ebb_e8cb718c.jpg
@@ -40,7 +40,7 @@ wooje | 우제 | wooje.days | 11분 전 | 잠깐 형 왜 이렇게 소름 돋지
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 
-Time: 102일 전
+Time: 102 DAYS AGO
 Likes: 196
 Saved: false
 Image: /assets/media/minseokpost3_826f3849.jpg
@@ -57,7 +57,7 @@ moon | 문 | moon.002 | 100일 전 | 오늘은 웬일로 평화로워 보이네
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 서울
-Time: 33일 전
+Time: 33 DAYS AGO
 Likes: 248
 Saved: false
 Image: /assets/media/minseokpost1_4964650e.jpg
@@ -74,7 +74,7 @@ hyunjun | 현준 | hyunjoon.c00 | 31일 전 | 아 나도 보러 가고 싶어졌
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 서울행 아침 비행기
-Time: 90일 전
+Time: 90 DAYS AGO
 Likes: 315
 Saved: false
 Image: /assets/media/minseokpost2_d180266c.jpg
@@ -91,7 +91,7 @@ minhyung | 이민형 | minhyung.lee | 89일 전 | 기념품 안 사오면 돌아
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 학생 휴게실 테이블
-Time: 54일 전
+Time: 54 DAY AGO
 Likes: 174
 Saved: false
 Image: /assets/media/minseokpost4_6bcad0f8.jpg
@@ -107,7 +107,7 @@ kyu | 규 | kyuhyukim | 53일 전 | 어제 내 충전기 선도 저기 껴 있�
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 인문관 3층
-Time: 65일 전
+Time: 65 DAY AGO
 Likes: 229
 Saved: false
 Image: /assets/media/minseokpost4_cc37a68c.jpg
@@ -123,7 +123,7 @@ minhyung | 이민형 | minhyung.lee | 64일 전 | 넘어지는 거 메이킹 필
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 규와 지훈의 아파트
-Time: 130일 전
+Time: 130 DAYS AGO
 Likes: 162
 Saved: false
 Image: /assets/media/minseokpost5_de04ade9.jpg
@@ -139,7 +139,7 @@ kwanghee | 광희 | kwanghee.k | 129일 전 | 네 머그컵이 싱크대에 도�
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 대학 체육관 복도
-Time: 340일 전
+Time: 340 DAYS AGO
 Likes: 287
 Saved: false
 Image: /assets/media/minseokpost6_de6e8038.jpg

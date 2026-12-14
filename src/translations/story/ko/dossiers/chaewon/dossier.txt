@@ -1,22 +1,22 @@
 id: chaewon
-name: Baek Chaewon
+name: 백채원
 age: 21
-papel: Media & Film Junior · Party Guest
-residencia: Dorm 600 · Riverside Annex
+role: 미디어영상학부 3학년 · 파티 참석자
+residence: 기숙사 600호 · 리버사이드 별관
 attendedParty: true
 status: alive
-alibi: Filmed short party clips until 00:40, then shared a cab back toward Dorms 400–600 with Mina at 01:15.
-interrogationsummary: Told officers Lee Minhyung seemed unusually tense after 00:15 and complained twice that someone kept eyeing his phone and camera bag near the hallway table. Handed over her phone clips at the precinct.
-detectivenotes: Clips submitted on Oct 24—check if backup copies remain on her personal cloud after the Chief Lieutenant's devices were smashed.
+alibi: 00:40까지 짧은 파티 영상을 촬영한 뒤 01:15경 미나와 함께 택시를 타고 기숙사 400~600호 방향으로 귀가함.
+interrogationSummary: 00:15 이후 이민형이 유독 긴장한 모습으로 보였으며, 복도 테이블 근처에서 누군가 자신의 휴대전화와 카메라 가방을 계속 주시한다고 두 번이나 불평했다고 진술함. 경찰서에 휴대전화 영상을 제출함.
+detectiveNotes: 10월 24일 영상 제출됨—서장의 기기들이 파손된 이후 개인 클라우드에 백업 사본이 남아 있는지 확인 필요.
 
 ---
 if_dead: minhyung
 time: Oct 24 · 21:40
-title: Submitted Party Clips
-text: Her short vertical clips show Minhyung checking his phone messages impatiently by the foyer stairs around 00:22. Wide pans of the living room between 23:20 and 00:40 also fail to show Park Jinseong anywhere in the room, contradicting his statement that he stayed there all night.
+title: 제출된 파티 영상
+text: 세로형 짧은 영상에서 00:22경 민형이 현관 계단 옆에서 초조하게 휴대전화 메시지를 확인하는 모습이 포착됨. 23:20~00:40 사이 거실 전체를 비춘 장면에서도 박진성의 모습은 전혀 보이지 않아 밤새 거실에 있었다는 진성과 진술이 엇갈림.
 
 ---
 chapter: 4
 time: Oct 25 · 13:15
-title: Cloud Backup Inquiry
-text: After the precinct evidence was destroyed, Chaewon reported her original phone clips had auto-deleted after 24 hours, leaving only blurred screenshots from before midnight.
+title: 클라우드 백업 조회
+text: 경찰서 증거물이 파손된 후 확인한 결과, 채원의 원본 휴대전화 영상은 24시간 뒤 자동 삭제되어 자정 이전의 흐릿한 스크린샷만 남은 상태임.

@@ -1,10 +1,10 @@
 id: taeho
-name: Kim Taeho
+name: 김태호
 age: 24
-papel: Economics Senior · Party Guest
-residencia: Seongnam-ro 
+role: 경제학과 4학년 · 파티 참석자
+residence: 성남로
 attendedParty: true
 status: alive
-alibi: Attended Dohyeon's party from 22:10 to 01:10 before claiming he drove straight to his Seongnam-ro studio; license plate reader on Main Avenue logged his car at 01:21.
-interrogationsummary: Friend of Dohyeon and Siwoo. Confirmed he saw Siwoo arguing quietly near the side entryway earlier in the night, though he claimed he drove straight out at 01:10 and never spoke with Park Jinseong.
-detectivenotes: Traffic camera confirms his direction at 01:21, but two departing guests reported seeing his car idling briefly beside the unlit side alley behind the villa before pulling onto Main Avenue. Guest photos also contradict his claim that he did not interact with Jinseong near the stairs.
+alibi: 22:10부터 01:10까지 도현의 파티에 참석한 뒤 성남로 원룸으로 바로 운전해 돌아갔다고 주장함; 큰길 번호판 인식기에 01:21 차량 통과 기록 확인됨.
+interrogationSummary: 도현 및 시우의 친구. 밤 이른 시각 옆 출입구 근처에서 시우가 나지막이 다투는 것을 보았다고 확인했으나, 자신은 01:10에 곧장 차를 몰고 나갔으며 박진성과는 말을 나눈 적 없다고 주장함.
+detectiveNotes: 교통 카메라상 01:21 주행 방향은 일치하나, 먼저 귀가하던 참석자 두 명이 태호의 차가 큰길로 빠져나가기 전 빌라 뒤편 불 꺼진 옆 골목 옆에 잠시 공회전하며 정차해 있었다고 제보함. 또한 다른 손님의 사진은 계단 근처에서 진성과 대화하지 않았다는 그의 주장과 모순됨.

@@ -1,24 +1,22 @@
-# Siwoo — Instagram Posts
-# Edit Caption (or Description), Likes, and Comments below. Separate posts with ---
-# Comment format: accountId | Author Name | ig_handle | time | Comment text
+# 시우 — 인스타그램 게시물
 
 Chapter: 15
-Location: Han Riverfront
+Location: 한강 변
 Time: 5 HOURS AGO
 Likes: 618
 Saved: false
 Image: /assets/media/siwooinstapostmaywithmingyu2027bekinder_4c71e2c0.jpg
 Tagged: mingyu | @lastfmrobbott
 Palette: #1e293b, #0f172a, #eab308
-Caption: may 2027 be kinder.
+Caption: 2027년은 부디 조금 더 다정하기를.
 Comments:
-mingyu | Mingyu | lastfmrobbott | 4h | it will be. 
-jihoon | Jihoon | jihoonjjjj | 3h | banana milk 
-suhwan | Suhwan | suhwan.p | 2h | hope 2027 is gentle on you both, hyungs
+mingyu | 민규 | lastfmrobbott | 4시간 전 | 그럴 거야. 
+jihoon | 지훈 | jihoonjjjj | 3시간 전 | 바나나우유 
+suhwan | 수환 | suhwan.p | 2시간 전 | 두 형한테 2027년은 부디 평온한 한 해가 되길 바라요
 
 ---
 Chapter: 2, 3, 4, 5, 6
-Location: Gyeong-gwan Hills Villa
+Location: 경관시 힐스 빌라
 Time: 25 MINUTES AGO
 Likes: 745
 Saved: false
@@ -26,31 +24,31 @@ Image: /assets/media/siwoopost1_58206fba.jpg
 Palette: #dc2626, #450a0a, #f87171
 Caption: 
 Comments:
-ghost | k_shadow88 | k_shadow88 | 25m | you still owe me 
-ghost | noface_gg | noface_gg | 20m | watch your back tonight
-ghost | razor_091 | razor_091 | 15m | bro
+ghost | k_shadow88 | k_shadow88 | 25분 전 | 너 아직 나한테 빚진 거 남았다 
+ghost | noface_gg | noface_gg | 20분 전 | 오늘 밤 뒤조심해라
+ghost | razor_091 | razor_091 | 15분 전 | 야
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Sidewalk Behind Commercial St
+Location: 번화가 뒤쪽 인도
 Time: 9 HOURS AGO
 Likes: 892
 Saved: false
 Image: /assets/media/siwoopost3_e7c90dfa.jpg
 Palette: #7f1d1d, #18181b, #ef4444
-Caption: Walked out the back alley and nearly tripped over this. Someone's having a bad night.
+Caption: 뒷골목으로 나오다가 하마터면 여기에 걸려 넘어질 뻔. 누군가 오늘 밤 운이 꽤 없네.
 Comments:
-mingyu | Mingyu | lastfmrobbott | 8h | Tell me you didn't actually leave it there.
-ghost | alleyrat_99 | alleyrat_99 | 8h | looks like what happened to the last guy who talked too much behind commercial st
-ghost | darklane_kr | darklane_kr | 7h | shouldn't be taking pictures back there bro
+mingyu | 민규 | lastfmrobbott | 8시간 전 | 설마 거기 그냥 두고 온 건 아니지.
+ghost | alleyrat_99 | alleyrat_99 | 8시간 전 | 번화가 뒤에서 말 너무 많던 마지막 녀석 꼴이랑 똑같네
+ghost | darklane_kr | darklane_kr | 7시간 전 | 거기 뒤쪽에서 사진 찍고 있으면 안 될 텐데 브로
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Downtown Arcade
+Location: 시내 오락실
 Time: 1 DAY AGO
 Likes: 1040
 Saved: false
 Image: /assets/media/siwoopost2_7e4a844f.jpg
 Palette: #991b1b, #27272a, #fca5a5
-Caption: Creepy 
+Caption: 기괴하네 
 Comments:

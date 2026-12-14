@@ -1,17 +1,17 @@
 id: kwanghee
-name: Kwanghee
+name: 광희
 age: 29
-papel: Freelance Mechanic
-residencia: Gyeong-gwan East Apartments
+role: 프리랜서 정비사
+residence: 경관시 동부 아파트
 attendedParty: true
 status: alive
-alibi: Spent the entire night inside Dohyeon's living room drinking, corroborated by three videos posted online.
-interrogationsummary: Initially joked during the interview until told Lee Minhyung's body was found steps from the party venue.
-detectivenotes: Loud presence on X and Instagram; unreliable sense of danger, unlikely to have operated unnoticed outside alone. Has deep family ties to the 2008 murder victims. Kwanghee’s father was wrongfully arrested weeks before the real killer was caught and died in prison before being exonerated. According to 2008 case files, the original killer framed his father out of resentment over an affair between them that resulted in a pregnancy she was forced to terminate.
+alibi: 밤새 도현의 거실 안에서 술을 마셨으며 온라인에 게시된 영상 세 개로 입증됨.
+interrogationSummary: 면담 초반에는 농담을 던졌으나 파티 장소에서 몇 걸음 떨어진 곳에서 이민형의 시신이 발견되었다는 말을 듣자 태도가 돌변함.
+detectiveNotes: X와 인스타그램에서 활발하고 시끄러운 존재감을 보임; 위험 감지 능력이 둔해 보이며 밖에서 혼자 눈에 띄지 않게 움직였을 가능성은 낮음. 2008년 살인 사건 피해자들과 깊은 가족사가 얽혀 있음. 광희의 아버지는 진범이 잡히기 몇 주 전 누명을 쓰고 체포되었다가 무죄가 밝혀지기 전 감옥에서 사망함. 2008년 사건 기록에 따르면, 원래 범인은 두 사람의 불륜 끝에 강제로 임신 중절을 해야 했던 일에 앙심을 품고 광희의 아버지에게 누명을 씌움.
 
 ---
 chapter: 7
 trigger: ch7_minseok_statement
 time: Oct 27 · 10:05
-title: Ch. 07 Update — Missing (Minseok Testimony)
-text: According to Ryu Minseok's precinct testimony, Kwanghee argued violently with both Kim Hyukkyu and Jaehyuk on Sunday night before being kicked out. Later that night he was lured to an abandoned house on the outskirts of town where the Bunny Killer held Minseok hostage, taunted Kwanghee that his family caused the burn scars and that Kwanghee would soon meet his father in hell while Minseok watched it all, and fired three gunshots after Kwanghee ordered Minseok to flee. Minseok saw only the Bunny Killer's figure still standing before escaping into the woods. No body has been recovered yet; Kwanghee remains officially listed as Missing pending precinct confirmation.
+title: 7장 업데이트 — 실종 (민석의 진술)
+text: 류민석의 경찰서 진술에 따르면, 광희는 일요일 밤 김혁규 및 재혁과 격렬하게 다툰 뒤 집에서 쫓겨남. 그날 밤 늦게 외곽의 버려진 집으로 유인당했고, 토끼 살인범은 민석을 인질로 잡은 채 광희의 집안 때문에 화상 흉터가 생겼으며 민석이 보는 앞에서 광희도 곧 지옥에 있는 아버지 곁으로 가게 될 것이라 조롱한 뒤, 광희가 민석에게 도망치라고 소리치자 세 발의 총격을 가함. 민석은 숲으로 도주하기 직전 토끼 살인범의 실루엣만 서 있는 것을 보았다고 함. 시신은 아직 수습되지 않았으며 광희는 경찰서 공식 확인 전까지 실종 상태로 등재됨.

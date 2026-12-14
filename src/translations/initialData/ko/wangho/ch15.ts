@@ -89,6 +89,17 @@ const translations: TranslationDictionary = {
   "Thank you for always looking out for him, Sanghyeok. Honestly... I don't know what we would've done without you.":
     '수환이 항상 챙겨줘서 고마워, 상혁아. 솔직히... 형 없었으면 우리 어땠을지 몰라.',
   "You don't ever have to thank me for that.": '그런 건 고마워 안 해도 돼.',
+  "He's your family, which means he's important to me too. You've carried everything by yourself for way too long, let me share the weight with you from now on.":
+    '네 가족이잖아, 그러니까 나한테도 소중한 사람이지. 그동안 너무 오랫동안 혼자 다 짊어지고 있었어. 이제부터는 나랑 같이 나누자.',
+  'Ugh, you really know how to make my heart ache...':
+    '아 진짜, 사람 마음 울리는 데는 뭐 있다니까...',
+  'Hurry back, okay? The house feels way too quiet now.':
+    '빨리 돌아와, 알겠지? 집이 지금 너무 조용하단 말이야.',
+  "I'm coming straight back to you. I love you..":
+    '바로 너한테 돌아가는 중이야. 사랑해..',
+  'I love you too, Sanghyeok. So much. Drive safe.':
+    '나도 사랑해, 상혁아. 정말 많이. 운전 조심해.',
 };
 
 export default translations;
+

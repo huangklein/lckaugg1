@@ -1,22 +1,22 @@
-# Song Mina — Instagram Posts
+# 송민아 — 인스타그램 게시물
 
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Gyeong-gwan University · Architecture Studio
+Location: 경관대학교 · 건축 스튜디오
 Time: 1 DAY AGO
 Likes: 54
 Saved: false
 Image: none
 Palette: #0284c7, #1e293b, #09090b
-Caption: Foam-core city blocks at 1 AM. Half the campus lights are still on across the quad.
+Caption: 새벽 1시에 만드는 폼보드 도시 블록. 광장 건너편 캠퍼스 불빛의 절반은 아직도 켜져 있네.
 
 ---
 Chapter: 4, 5, 6
-Location: Dorm 400 · North Wing
+Location: 기숙사 400호 · 북동관
 Time: 3 HOURS AGO
 Likes: 77
 Saved: false
 Image: none
 Palette: #334155, #1e293b, #0f172a
-Caption: Rain on the Dorm 400 stairwell. Staying indoors with hot tea today.
+Caption: 기숙사 400호 계단실에 내리는 비. 오늘은 따뜻한 차 마시면서 실내에 머물기.
 Comments:
-seoyun | Han Seoyun | seoyun.film | 2h | Knocking on 302 in five minutes, bringing pastries.
+seoyun | 한서윤 | seoyun.film | 2시간 전 | 5분 뒤에 302호 문 두드릴게, 빵 챙겨 가는 중.

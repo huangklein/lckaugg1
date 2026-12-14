@@ -2,7 +2,7 @@
 
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관대학교 · 암실 별관
-Time: 20시간 전
+Time: 20 HOURS AGO
 Likes: 91
 Saved: false
 Image: none
@@ -12,7 +12,7 @@ Caption: 밤 10시 캠퍼스 폐쇄 전에 건조 중인 붉은 안전등 인화
 ---
 Chapter: 6
 Location: 기숙사 400호 · 북동관
-Time: 1시간 전
+Time: 1 HOUR AGO
 Likes: 72
 Saved: false
 Image: none

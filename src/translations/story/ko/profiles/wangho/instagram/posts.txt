@@ -2,7 +2,7 @@
 
 Chapter: 13
 Location: 경관시
-Time: 10분 전
+Time: 10m
 Likes: 2140
 Saved: false
 Images: /assets/media/image_9e61e0a6.png, /assets/media/image_e8a1fb4c.png, /assets/media/image_a52e4afa.png, /assets/media/image_8737a648.png
@@ -24,7 +24,7 @@ suhwan | 수환 | suhwan.p | 1분 전 | 영원히 기억할게요, 형도 몸조
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시
-Time: 7일 전
+Time: 7 DAYS AGO
 Likes: 1245
 Saved: false
 Image: /assets/media/image_b2ea0840.png
@@ -40,7 +40,7 @@ wooje | 우제 | wooje.days | 6일 전 | 형은 왜 뭘 안 해도 화보처럼 
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시
-Time: 14일 전
+Time: 14 DAYS AGO
 Likes: 980
 Saved: false
 Image: /assets/media/image_7d3e1318.png
@@ -56,7 +56,7 @@ minseok | 민석 | rminseokk | 13일 전 | 다음엔 미리 연락해!! 도현�
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 중국 상하이 외탄
-Time: 34일 전
+Time: 34 DAYS AGO
 Likes: 1580
 Saved: false
 Image: /assets/media/image_f6899e96.png
@@ -73,7 +73,7 @@ jihoon | 지훈 | jihoonjjjj | 32일 전 | 여행 사진 덤프 완벽하네
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 캠퍼스 산책로
-Time: 200일 전
+Time: 200 DAYS AGO
 Likes: 845
 Saved: false
 Image: /assets/media/wanghopost1_5ebab974.jpg
@@ -89,7 +89,7 @@ minseok | 민석 | rminseokk | 199일 전 | 벌써 봄옷 꺼내 입었네!!
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 캠퍼스
-Time: 42일 전
+Time: 42 DAYS AGO
 Likes: 1120
 Saved: false
 Image: /assets/media/wanghopost2_b6adb0d0.jpg
@@ -106,7 +106,7 @@ kwanghee | 광희 | kwanghee.k | 41일 전 | 올해의 우연한 앨범 커버 �
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시
-Time: 20일 전
+Time: 20 DAYS AGO
 Likes: 790
 Saved: false
 Image: /assets/media/wanghopost4_7aafdbb8.jpg
@@ -122,7 +122,7 @@ minhyung | 이민형 | minhyung.lee | 19일 전 | 여기 조명 진심 미쳤네
 ---
 Chapter: 4, 5, 6
 Location: 경관시 구시가지
-Time: 2일 전
+Time: 2 DAYS AGO
 Likes: 684
 Saved: false
 Image: /assets/media/wanghopost8_20309af7.jpg

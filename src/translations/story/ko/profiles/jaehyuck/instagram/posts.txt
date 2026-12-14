@@ -1,9 +1,4 @@
-# Jaehyuk — Instagram Posts
-# Edit Caption (or Description), Likes, and Comments below. Separate posts with ---
-# Comment format: accountId | Author Name | ig_handle | time | Comment text
-
-
-
+# 재혁 — 인스타그램 게시물
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6
@@ -13,73 +8,73 @@ Likes: 309
 Saved: false
 Image: /assets/media/jaehyukpost2_b71a93e6.jpg
 Palette: #064e3b, #022c22, #6ee7b7
-Caption: Thank  you, I will miss you all.
+Caption: 고마워요, 다들 정말 보고 싶을 거예요.
 Comments:
-ghost | Jimin | shinjimin98 | 300d | Still owe you dinner before you disappear again.
+ghost | 지민 | shinjimin98 | 300일 전 | 다시 사라지기 전에 아직 내가 저녁 한 끼 사야 하는데.
 
 
 ---
-Chapter: Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
-Location: Old Stairwell
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
+Location: 낡은 계단실
 Time: 16 DAYS AGO
 Likes: 184
 Saved: false
 Image: /assets/media/jaehyukpost2_115db400.jpg
 Palette: #18181b, #27272a, #71717a
-Caption: Imagine falling off there.
+Caption: 저기서 굴러떨어진다고 상상해 봐.
 Comments:
-suhwan | Suhwan | suhwan.p | 16d | wtf hyung
-mingyu | Mingyu | lastfmrobbott | 16d | Please don't walk down stairs like that in the dark!!
-jihoon | Jihoon | jihoonjjjj | 15d | Where do you even find buildings like this.
+suhwan | 수환 | suhwan.p | 16일 전 | 뭐야 형 미쳤어
+mingyu | 민규 | lastfmrobbott | 16일 전 | 어두울 때 제발 저런 계단 내려가지 마세요!!
+jihoon | 지훈 | jihoonjjjj | 15일 전 | 대체 이런 건물은 어디서 찾아내는 거냐.
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
-Location: Gyeong-gwan Rail Crossing
+Location: 경관시 철도 건널목
 Time: 29 DAYS AGO
 Likes: 217
 Saved: false
 Image: /assets/media/jaehyukpost3_3a2bf752.jpg
 Palette: #09090b, #27272a, #a16207
-Caption: Late. Always. Late
+Caption: 늦음. 항상. 늦음
 Comments:
-jihoon | Jihoon | jihoonjjjj | 29d | Sounds like you.
-mingyu | Mingyu | lastfmrobbott | 28d | Twtf hyung
+jihoon | 지훈 | jihoonjjjj | 29일 전 | 딱 네 얘기네.
+mingyu | 민규 | lastfmrobbott | 28일 전 | 으악 형
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
-Location: Back Alley Wall
+Location: 뒷골목 담벼락
 Time: 16 DAYS AGO
 Likes: 263
 Saved: false
 Image: /assets/media/jaehyukpost4_9b3e2322.jpg
 Palette: #1c1917, #44403c, #a8a29e
-Caption: Shortcut.
+Caption: 지름길.
 Comments:
-suhwan | Suhwan | suhwan.p | 16d | heyyyyy no posting me
-mingyu | Mingyu | lastfmrobbott | 16d | Wait why are you guys taking the back alleys again lol
-jihoon | Jihoon | jihoonjjjj | 15d | Good way to get jumped.
+suhwan | 수환 | suhwan.p | 16일 전 | 야아아 내 사진 올리지 마
+mingyu | 민규 | lastfmrobbott | 16일 전 | 잠깐 형들 왜 또 뒷골목으로 다니고 있어요 ㅋㅋ
+jihoon | 지훈 | jihoonjjjj | 15일 전 | 습격당하기 딱 좋은 길이네.
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
-Location: Old District Perimeter
+Location: 구시가지 외곽
 Time: 22 DAYS AGO
 Likes: 198
 Saved: false
 Image: /assets/media/jaehyukpost5_66f3370e.jpg
 Palette: #09090b, #18181b, #52525b
-Caption: is it? 
+Caption: 그럴까? 
 Comments:
-jihoon | Jihoon | jihoonjjjj | 22d | thats creepyyy
-mingyu | Mingyu | lastfmrobbott | 21d | Check your DMs!! Sent you the new demo track.
+jihoon | 지훈 | jihoonjjjj | 22일 전 | 소름 돋네
+mingyu | 민규 | lastfmrobbott | 21일 전 | DM 확인해 주세요!! 새 데모 트랙 보냈어요.
 
 ---
 Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
-Location: Seongnam Neighborhood
+Location: 성남 동네
 Time: May 11, 2025
 Likes: 241
 Saved: false
 Image: /assets/media/jaehyukpost1_8101c110.jpg
 Palette: #022c22, #047857, #34d399
-Caption: How strange.
+Caption: 참 이상하네.
 Comments:
-suhwan | Suhwan | suhwan.p | 400d | <3
+suhwan | 수환 | suhwan.p | 400일 전 | <3

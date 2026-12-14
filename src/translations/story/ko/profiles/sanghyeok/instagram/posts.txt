@@ -1,9 +1,7 @@
-# Lee Sanghyeok — Instagram Posts
-# Edit Caption (or Description), Likes, and Comments below. Separate posts with ---
-# Comment format: accountId | Author Name | ig_handle | time | Comment text
+# 이상혁 — 인스타그램 게시물
 
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Dorm 304 · Gyeong-gwan
+Location: 기숙사 304호 · 경관시
 Time: 30d AGO
 Likes: 31
 Saved: false
@@ -11,5 +9,4 @@ Image: /assets/media/Sanghyeokpost1_d66f38d2.jpg
 Palette: #18181b, #27272a, #52525b
 Caption: <3
 Comments:
-minhyung | Lee Minhyung | minhyung.lee | 30d | Cute
-
+minhyung | 이민형 | minhyung.lee | 30일 전 | 귀엽네

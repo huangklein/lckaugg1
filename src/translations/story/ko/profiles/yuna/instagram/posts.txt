@@ -1,22 +1,22 @@
-# Park Yuna — Instagram Posts
+# 박유나 — 인스타그램 게시물
 
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Gyeong-gwan University Quad
+Location: 경관대학교 광장
 Time: 1 DAY AGO
 Likes: 43
 Saved: false
 Image: none
 Palette: #10b981, #065f46, #064e3b
-Caption: Autumn ginkgo trees outside Business Hall before morning lecture.
+Caption: 오전 강의 들어가기 전 경영관 앞 가을 은행나무들.
 Comments:
-soyeon | Kang Soyeon | soyeon.canvas | 19h | Save me a seat in the courtyard cafe after class!
+soyeon | 강소연 | soyeon.canvas | 19시간 전 | 수업 끝나고 안뜰 카페에 내 자리 하나 맡아둬!
 
 ---
 Chapter: 2, 3, 4, 5, 6
-Location: Dorm 500 · East Courtyard
+Location: 기숙사 500호 · 동쪽 안뜰
 Time: 14 HOURS AGO
 Likes: 64
 Saved: false
 Image: none
 Palette: #4f46e5, #1e1b4b, #09090b
-Caption: Getting ready in Dorm 500 with the floor girls before heading up to Dohyeon's.
+Caption: 도현 선배네 올라가기 전 기숙사 500호에서 같은 층 여자애들이랑 준비 중.

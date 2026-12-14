@@ -1,18 +1,17 @@
 id: kyu
-name: Kim Hyukkyu
+name: 김혁규
 age: 30
-papel: Nurse
-residencia: Gyeong-gwan East Apartments
+role: 간호사
+residence: 경관시 동부 아파트
 attendedParty: false
 status: alive
-alibi: Stayed home locking during the party hours.
-interrogationsummary: Blunt and protective during questioning; insisted neither Minseok nor Jihoon would do something like this.
-detectivenotes: Strongly distrusts outsiders near his household. Has no confirmed connection to Minhyung. Allegedly in a relationship with Kwanghee. Deeply tied to the 2008 murders—his older sister, Kim Gyuri (15), was among the victims. Reports from that time suggest the Rabbit killer targeted their family out of a twisted obsession with silencing anyone connected to her past secret and her family's social circle, viewing their household as a direct threat to her double life. His mother, Jang Miyeon, survived and became one of the key pillars in uncovering the original killer's identity alongside Inspector Kang—orchestrating the move that forced the original killer to reveal herself and set fire to the place where she was hiding, earning Miyeon recognition as a heroine to this day. Hyukkyu remains very vocal about the "Rabbit Killer" case, having even given media interviews about the tragedy during his teenage years.
+alibi: 파티 시간 동안 문을 잠그고 집에 머무름.
+interrogationSummary: 조사 내내 직설적이고 방어적인 태도; 민석이나 지훈 모두 이런 짓을 저지를 사람들이 아니라고 강하게 주장함.
+detectiveNotes: 가족 주변에 접근하는 외부인을 극도로 불신함. 민형과의 확인된 접점 없음. 광희와 교제 중이라는 소문이 있음. 2008년 살인 사건과 깊이 연관됨—그의 누나 김규리(15)가 희생자 중 한 명이었음. 당시 보고서에 따르면 토끼 살인범은 자신의 과거 비밀과 가족의 사교계 인맥에 연결된 이들을 침묵시키려는 뒤틀린 집착으로 이들의 가정을 이중생활의 직접적 위협으로 간주해 표적으로 삼음. 어머니 장미연은 살아남아 강 경감과 함께 진범의 정체를 밝혀낸 핵심 인물이 되었고, 진범이 정체를 드러내고 은신처에 불을 지르게 만든 계기를 마련해 오늘날까지 영웅으로 평가받음. 혁규는 십 대 시절 언론 인터뷰에 응했을 정도로 "토끼 살인마" 사건에 대해 여전히 거침없이 목소리를 냄.
 
 ---
 chapter: 7
 trigger: ch7_minseok_statement
 time: Oct 27 · 10:05
-title: Ch. 07 Update — Sunday Night Fight & Absence
-text: Minseok's statement confirmed Kyu came home from his shift Sunday evening to find Kwanghee and Jaehyuk in the living room, sparking a severe three-way fight. Kyu kicked Kwanghee out, ordered Minseok to pack his things, and did not sleep at home Sunday night—leaving his whereabouts between Sunday night and Monday evening unverified.
-
+title: 7장 업데이트 — 일요일 밤의 다툼 및 부재
+text: 민석의 진술에 따르면 규는 일요일 저녁 근무를 마치고 귀가했다가 거실에서 광희와 재혁을 발견하고 격렬한 삼자 다툼을 벌임. 규는 광희를 내쫓고 민석에게 짐을 싸라고 지시했으며 그날 밤 집에서 자지 않아 일요일 밤부터 월요일 저녁 사이의 행적이 확인되지 않고 있음.

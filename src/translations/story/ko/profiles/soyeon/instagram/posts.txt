@@ -1,22 +1,22 @@
-# Kang Soyeon — Instagram Posts
+# 강소연 — 인스타그램 게시물
 
 Chapter: 1, 2, 3, 4, 5, 6
-Location: Dorm 500 · East Courtyard
+Location: 기숙사 500호 · 동쪽 안뜰
 Time: 19 HOURS AGO
 Likes: 68
 Saved: false
 Image: none
 Palette: #f59e0b, #b45309, #292524
-Caption: Late golden hour through the Fine Arts skylight before heading back to Dorm 500.
+Caption: 기숙사 500호로 돌아가기 전 순수미술동 채광창을 통해 들어오는 늦은 골든아워.
 Comments:
-mina | Song Mina | mina.arch | 17h | That warm light on the wood floor looks unreal.
+mina | 송민아 | mina.arch | 17시간 전 | 나무 바닥에 닿은 따뜻한 빛 색감 미쳤다.
 
 ---
 Chapter: 2, 3, 4, 5, 6
-Location: Gyeong-gwan Hills Villa
+Location: 경관시 힐스 빌라
 Time: 11 HOURS AGO
 Likes: 94
 Saved: false
 Image: none
 Palette: #9333ea, #3b0764, #09090b
-Caption: Warm patio lights at Dohyeon's before the crowd got way too loud.
+Caption: 사람들이 너무 시끄러워지기 전 도현이네의 따뜻한 파티오 조명.

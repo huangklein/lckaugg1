@@ -2,7 +2,7 @@
 
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 경관시 힐스 빌라
-Time: 1시간 전
+Time: 1 HOUR AGO
 Likes: 1240
 Saved: false
 Image: none
@@ -18,7 +18,7 @@ ghost | lina_seoul | lina_seoul | 35분 전 | 9시에 보자 ♡
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 인천국제공항 터미널
-Time: 30일 전
+Time: 30 DAYS AGO
 Likes: 1890
 Saved: false
 Image: /assets/media/dohyeonpost3_12369d1c.jpg
@@ -36,7 +36,7 @@ ghost | minho_vip | minho_vip | 28일 전 | 형 환영해, 다들 라운지에�
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 서울 지하 언더그라운드
-Time: 5일 전
+Time: 5 DAYS AGO
 Likes: 1650
 Saved: false
 Image: /assets/media/dohyeonpost2_41abbcd1.jpg
@@ -54,7 +54,7 @@ ghost | ryan_gt | ryan_gt | 4일 전 | 그날 밤 라인업 깔끔했지 🔥
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 한강 테라스
-Time: 12일 전
+Time: 12 DAYS AGO
 Likes: 1420
 Saved: false
 Image: /assets/media/dohyeonpost4_f0d176e4.jpg
@@ -72,7 +72,7 @@ ghost | dave_h | dave_h | 10일 전 | 도시에서 루프탑 뷰는 여기가 �
 ---
 Chapter: 1, 2, 3, 4, 5, 6
 Location: 메인 스테이지 백스테이지
-Time: 24일 전
+Time: 24 DAYS AGO
 Likes: 2110
 Saved: false
 Image: /assets/media/dohyeonpost1_263e2ef6.jpg
@@ -89,7 +89,7 @@ ghost | k_junho | k_junho | 22일 전 | 역시 레전드급이지
 ---
 Chapter: 1, 2, 3, 4, 5, 6, 7
 Location: 서울 청담동
-Time: 210일 전
+Time: 210 DAYS AGO
 Likes: 2480
 Saved: false
 Image: /assets/media/image_b086f47b.png

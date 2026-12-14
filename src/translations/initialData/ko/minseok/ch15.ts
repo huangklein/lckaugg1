@@ -65,6 +65,47 @@ const translations: TranslationDictionary = {
   '"Just enjoy today first."': '"일단 오늘 하루는 즐겨."',
   'Graduation Courtyard — Suhwan’s Request': '졸업식 안뜰 — 수환이의 부탁',
   'Gyeong-gwan University · Courtyard': '경관대학교 · 안뜰',
+  'Outside the loud graduation auditorium, Suhwan quietly asks Sanghyeok about the approved day 23 visitation and asks for a ride to the capital before Wangho notices—and Sanghyeok agrees.':
+    '시끌벅적한 졸업식 강당 바깥에서, 수환은 승인된 23일 면회 소식을 확인하고 왕호가 눈치채기 전에 서울까지 태워달라고 상혁에게 조용히 부탁한다—그리고 상혁은 이에 동의한다.',
+
+  // === CH15_MINSEOK_NIGHT_OPENING & SCRIPT ===
+  'Hyuuung': '형으응',
+  'Send me the photos you took!': '형 찍은 사진들 보내줘!',
+  '+14 photos': '+14장의 사진',
+  'OH MY GOD HAHAHAHAHAHA': '아 미친 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ',
+  'HELP...': '살려줘...',
+  'Did you like them?': '마음에 들어?',
+  'Some of them lol': '몇 장은 ㅋㅋ',
+  'The group one at the table is actually really good though. Everyone looks so happy.':
+    '근데 식탁에서 다 같이 찍은 단체 사진은 진짜 잘 나왔다. 다들 너무 행복해 보여.',
+  "Dinner was really nice, wasn't it?": '저녁 식사 진짜 좋았지?',
+  "Yeah, it's good to see all of you happy.": '응, 너희 다들 웃는 모습 보니까 좋더라.',
+  "Have you decided what you're going to do next year, Minseok?":
+    '민석아, 내년에는 뭐 할지 정했어?',
+  'Hmmm': '음...',
+  "I think I'm going to stay here": '아무래도 여기 남을 것 같아',
+  "With Kyu and Jihoon hyung... and with Wooje too, I can't just leave them all alone.":
+    '규 형이랑 지훈이 형도 있고... 우제도 있는데, 다들 두고 혼자 떠날 순 없잖아.',
+  "And if I can't find a job in my field right away, I can just work at the convenience store, it's no big deal because I love it there.":
+    '전공 살린 일자리를 당장 못 구하더라도 편의점에서 일하면 되지 뭐. 나 거기 일하는 거 좋아해서 별문제 없어.',
+  'Haha, cute.': '하하, 귀엽네.',
+  'Me?': '내가?',
+  'Well, you do have a criminal investigation on your resume now.':
+    '뭐, 이제 이력서에 형사 사건 수사 경력도 한 줄 넣을 수 있겠네.',
+  "That's true... but I don't want to deal with any of that stuff anymore, hyung. I'll leave that to you.":
+    '그렇긴 하지... 근데 난 이제 그런 일 더는 엮이고 싶지 않아, 형. 그건 형한테 맡길게.',
+  'Good. Stay out of trouble.': '잘 생각했어. 사고 치지 말고 얌전히 지내.',
+  "Just don't disappear.": '대신 사라지진 마.',
+  "I won't.": '안 사라져.',
+  "Even if I tried, I don't think I could lol.": '그러려고 해도 이제 못 그럴 것 같아 ㅋㅋ.',
+  "We're definitely still going to see each other a lot.":
+    '우리 앞으로도 분명 자주 볼 거잖아.',
+  'Right?': '그치?',
+  "Definitely. You're stuck with me now.": '당연하지. 이제 나한테 발목 잡힌 거야.',
+  'YOU ARE': '형이야말로',
+  'Through thick and thin, Minseok.': '무슨 일이 있어도 함께다, 민석아.',
+  'Through thick and thin.': '무슨 일이 있어도.',
 };
 
 export default translations;
+

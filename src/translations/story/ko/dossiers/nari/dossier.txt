@@ -1,10 +1,10 @@
 id: nari
-name: Yoon Nari
+name: 윤나리
 age: 24
-papel: Marketing Senior · Party Guest
-residencia: Seongnam-ro · Villa Terrace Apt
+role: 마케팅학과 4학년 · 파티 참석자
+residence: 성남로 · 빌라 테라스 아파트
 attendedParty: true
 status: alive
-alibi: Claimed she left Dohyeon's villa around 00:55 in a friend's sedan; a tollgate dashcam along Seongnam-ro captured the friend's car heading downtown at 01:12.
-interrogationsummary: Admitted she was focused on the lounge music and drinks and barely noticed who walked out onto the back patio; recalled Dohyeon complaining about uninvited friends of friends showing up.
-detectivenotes: Conflicting sighting: although the friend's sedan passed the tollgate at 01:12, a saved Instagram Story timestamped at 02:07 AM (the same clip placing Choi Hyunjoon still at the party) catches Nari walking past the kitchen hallway inside the villa. Re-interview required to confirm who actually rode in the sedan.
+alibi: 00:55경 친구의 승용차를 타고 도현의 빌라를 떠났다고 주장함; 성남로 톨게이트 단속 카메라에 01:12 친구 차량이 시내 방향으로 주행하는 모습이 포착됨.
+interrogationSummary: 라운지 음악과 술자리에 집중하느라 뒤쪽 파티오로 누가 나갔는지 거의 신경 쓰지 못했다고 인정함; 도현이 초대받지 않은 친구의 친구들이 찾아오는 것에 불평하던 것을 기억함.
+detectiveNotes: 목격 시각 모순: 친구의 승용차는 01:12에 톨게이트를 통과했으나, 오전 02:07 타임스탬프가 찍힌 저장된 인스타그램 스토리 영상(최현준이 여전히 파티에 있었던 것과 같은 클립)에서 나리가 빌라 내부 주방 복도를 지나가는 모습이 포착됨. 실제로 누가 승용차에 탔는지 확인하기 위한 재조사 필요.

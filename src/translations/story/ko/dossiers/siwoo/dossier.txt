@@ -1,20 +1,17 @@
 id: siwoo
-name: Son Siwoo
+name: 손시우
 age: 27
-papel: Chemistry Junior · Party Guest 
-residencia: Dorm 500
+role: 화학과 3학년 · 파티 참석자
+residence: 기숙사 500호
 attendedParty: true
 status: alive
-alibi: Arrived at Dohyeon's villa at 22:30; left abruptly around 00:15 after spotting Jaehyuk near the patio.
-interrogationsummary: Volatile when questioned. Insists he walked straight back to his apartment before anything happened in the woods.
-detectivenotes: Left early—timeline between 00:15 and 01:30 lacks independent verification.
+alibi: 22:30에 도현의 빌라에 도착했다가 00:15경 파티오 근처에서 재혁을 본 뒤 돌연 자리를 뜸.
+interrogationSummary: 심문 내내 날 선 반응. 숲에서 무슨 일이 벌어지기 전에 곧장 자신의 아파트로 걸어 돌아갔다고 강하게 주장함.
+detectiveNotes: 일찍 귀가함—00:15~01:30 사이 동선에 대한 독립적인 입증 자료 부족.
 
 ---
 chapter: 4
 trigger: ch4_hyunjun_clue
 time: Oct 25 · 08:51
-title: Eyewitness Lead — Trailing Lee Minhyung at the Party
-text: Hyunjoon confirmed privately that Siwoo repeatedly followed Minhyung from room to room and toward the back patio during Dohyeon's party. Because Minhyung ran a famous YouTube channel and loved filming constantly, Siwoo almost certainly appeared on Minhyung's video recordings. Family and past links were not found.
-
-
-
+title: 목격자 단서 — 파티에서 이민형을 미행
+text: 현준은 도현의 파티 도중 시우가 방에서 방으로, 그리고 뒤쪽 파티오를 향해 민형을 거듭 뒤따라다니는 것을 보았다고 사적으로 증언함. 민형이 유명 유튜브 채널을 운영하며 쉴 새 없이 촬영하기를 좋아했기 때문에 민형의 영상 녹화본에 시우의 모습이 찍혔을 가능성이 거의 확실함. 가족 및 과거 연관성은 발견되지 않음.
