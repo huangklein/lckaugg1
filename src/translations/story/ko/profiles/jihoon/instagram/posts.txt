@@ -1,0 +1,47 @@
+# Jihoon — Korean Translation of Instagram Posts
+
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 목초지 언덕
+Time: 30일 전
+Likes: 214
+Saved: false
+Image: /assets/media/jihoonpost1_5d3fcd90.jpg
+Palette: #334155, #09090b, #475569
+Caption: 오후 휴식 
+Comments:
+kyu | 규 | kyuhyukim | 22시간 전 | 하마터면 내 손가락 물릴 뻔했어.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 옥상 주차장
+Time: 31일 전
+Likes: 189
+Saved: false
+Image: /assets/media/jihoonpost2_d9364cac.jpg
+Palette: #1e293b, #09090b, #64748b
+Caption: 연습 끝나고 심야 옥상 러닝.
+Comments:
+mingyu | 민규 | lastfmrobbott | 12시간 전 | 꺄아아아아아아아아
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 구시가지 골목
+Time: 6일 전
+Likes: 146
+Saved: false
+Image: /assets/media/jihoonpost3_a637d3f0.jpg
+Palette: #27272a, #09090b, #52525b
+Caption: 걸어 돌아오는 길이 어땠는지는 묻지 마.
+Comments:
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 동네 공원
+Time: 3일 전
+Likes: 173
+Saved: false
+Image: /assets/media/jihoonpost4_68952ffa.jpg
+Palette: #0f172a, #1e293b, #475569
+Caption: 자정 넘은 여기는 너무 고요해서 으스스하네.
+Comments:
+minseok | 민석 | rminseokk | 2시간 전 | 얼른 안으로 들어가.

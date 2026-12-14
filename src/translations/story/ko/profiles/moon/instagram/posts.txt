@@ -1,0 +1,73 @@
+# Moon — Korean Translation of Instagram Posts
+
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 
+Time: 15일 전
+Likes: 842
+Saved: false
+Image: /assets/media/moonpost1_084c4e0b.jpg
+Palette: #b45309, #451a03, #f59e0b
+Caption: 안녕
+Comments:
+hyunjun | 현준 | hyunjoon.c00 | 5시간 전 | 오전 강의는 좀 빼먹지 마라.
+ghost | sua_02 | sua_02 | 15일 전 | 와 머리 자른 거 왜 이렇게 잘 어울려 😭
+chaewon | 백채원 | chaewon.35mm | 15일 전 | 오늘 복도에서 못 알아볼 뻔했잖아.
+ghost | haneul.xoxo | haneul.xoxo | 14일 전 | 모델이야 뭐야?? 카톡이나 좀 봐 lol
+kwanghee | 광희 | kwanghee.k | 14일 전 | 드디어 비밀번호 기억해 냈네 이 자식
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 
+Time: 200일 전
+Likes: 1120
+Saved: false
+Image: /assets/media/moonpost2_aa8ce2c4.jpg
+Palette: #1d4ed8, #1e1b4b, #93c5fd
+Caption: 
+Comments:
+minhyung | 이민형 | minhyung.lee | 200일 전 | 왜?
+ghost | yujin.ggu | yujin.ggu | 200일 전 | 캠퍼스에서 자주 못 봐서 아쉬워!
+minseok | 민석 | rminseokk | 200일 전 | 이거 당장 지워라
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 기숙사 엘리베이터
+Time: 6일 전
+Likes: 965
+Saved: false
+Image: /assets/media/moonpost3_752cf6e0.jpg
+Palette: #18181b, #3f3f46, #e4e4e7
+Caption: 
+Comments:
+mina | 송민아 | mina.arch | 6일 전 | 이거 몇 층에서 찍은 거야?
+ghost | eunbi_03 | eunbi_03 | 6일 전 | 엘리베이터 조명이 다 살렸네 진짜
+ghost | dain.ly | dain.ly | 6일 전 | 늘 귀여움 ♡
+hyunjun | 현준 | hyunjoon.c00 | 5일 전 | 아이스아메리카노 사러 1층 내려가면서 거울 셀카는 또 찍었네.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 골목
+Time: 10일 전
+Likes: 784
+Saved: false
+Image: /assets/media/moonpost4_5aa6c122.jpg
+Palette: #09090b, #27272a, #71717a
+Caption: 자정 넘은 귀가길.
+Comments:
+seoyun | 한서윤 | seoyun.film | 10일 전 | 구도 좋은데, 누가 찍어줬어?
+ghost | jiwon_k99 | jiwon_k99 | 10일 전 | 흔들린 골목길 사진인데도 왜 이렇게 잘 나왔지
+dohyeon | 도현 | dohyeon.vip | 9일 전 | 자정 넘어서 돌아다닐 거면 나한테 연락해.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 동해안 해변
+Time: 28일 전
+Likes: 1340
+Saved: false
+Image: /assets/media/moonpost2_2861f898.jpg
+Palette: #0f172a, #1e3a8a, #93c5fd
+Caption: 바닷바람 엄청 차네.
+Comments:
+yuna | 박유나 | yuna.ggu | 28일 전 | 엄청 추워 보여!! 
+ghost | chaerin.kr | chaerin.kr | 28일 전 | 와 나도 다음에 데려가줘!!
+minhyung | 이민형 | minhyung.lee | 27일 전 | 올해 갔던 여행 중에 제일 최고였지.

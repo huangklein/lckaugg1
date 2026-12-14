@@ -1,0 +1,84 @@
+# Kyu — Korean Translation of Instagram Posts
+
+Chapter: 15
+Location: 경관시
+Time: 2시간 전
+Likes: 384
+Saved: false
+Image: /assets/media/hyukkyuinstapostthisyear..._16a81fb5.jpg
+Palette: #475569, #1e293b, #cbd5e1
+Caption: 이제 더 좋은 날들로 나아가자.
+Comments:
+minseok | 민석 | rminseokk | 1시간 전 | 맨날 형한테만 달려간다니까요 🤍
+jihoon | 지훈 | jihoonjjjj | 52분 전 | 코트 주머니에 또 간식 들고 다니지, 너?
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 
+Time: 200일 전
+Likes: 318
+Saved: false
+Image: /assets/media/hykkyupost2_cd36d226.jpg
+Palette: #0369a1, #0f172a, #1e293b
+Caption: 
+Comments:
+minseok | 민석 | rminseokk | 20시간 전 | ㅋㅋ
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 
+Time: 90일 전
+Likes: 184
+Saved: false
+Image: /assets/media/hyukkyupost1_3674395a.jpg
+Palette: #1e293b, #0f172a, #38bdf8
+Caption: 아무튼 뭐
+Comments:
+minseok | 민석 | rminseokk | 90일 전 | 나다아아
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 골목
+Time: 40일 전
+Likes: 152
+Saved: false
+Image: /assets/media/hyukkyupost2_13296d45.jpg
+Palette: #0f172a, #1e293b, #475569
+Caption: <3
+Comments:
+kwanghee | 광희 | kwanghee.k | 40일 전 | 전화 좀 하면 받어라.
+minseok | 민석 | rminseokk | 40일 전 | 언제나 형 생각뿐이지.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 애견 카페 테라스
+Time: 21일 전
+Likes: 247
+Saved: false
+Image: /assets/media/hyukkyupost_3fd6ee40.jpg
+Palette: #0284c7, #0f172a, #7dd3fc
+Caption: 조용한 오후.
+Comments:
+
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 
+Time: 15일 전
+Likes: 291
+Saved: false
+Image: /assets/media/hyukkyupost4_ee2beae1.jpg
+Palette: #1e293b, #09090b, #64748b
+Caption: 
+Comments:
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 
+Time: 4일 전
+Likes: 236
+Saved: false
+Image: /assets/media/hyukkyupost5_f4556149.jpg
+Palette: #0369a1, #0f172a, #38bdf8
+Caption: 
+Comments:

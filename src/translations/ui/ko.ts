@@ -156,6 +156,8 @@ export const UI_KO: TranslationDictionary = {
   'online': '온라인',
   'Online': '온라인',
   'typing...': '입력 중...',
+  'is typing...': '입력 중...',
+  'is typing': '입력 중',
   'Today': '오늘',
   'Yesterday': '어제',
   'Read more': '더 보기',

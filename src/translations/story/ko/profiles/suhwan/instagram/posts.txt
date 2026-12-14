@@ -1,0 +1,24 @@
+# Suhwan — Korean Translation of Instagram Posts
+
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 경관시 커피숍
+Time: 50일 전
+Likes: 142
+Saved: false
+Image: /assets/media/suhwanpost1_6ae1956b.jpg
+Palette: #0284c7, #082f49, #38bdf8
+Caption: 늘 10분씩 늦는 사람 기다리는 중.
+Comments:
+jihoon | 지훈 | jihoonjjjj | 50일 전 | 주차하고 있다고 했잖아.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: 해안 우회도로
+Time: 450일 전
+Likes: 215
+Saved: false
+Image: /assets/media/suhwanpost2_f02a376a.jpg
+Palette: #0369a1, #0f172a, #38bdf8
+Caption: 학교 그립다
+Comments:
+jaehyuk | 재혁 | jh2912 | 450일 전 | 와우자
