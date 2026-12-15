@@ -19,16 +19,23 @@ export interface FilesAppProps {
   profiles: MinseokFriendProfile[];
   hasMinseokPdf: boolean;
   hasWanghoDnaPdfs: boolean;
+  hasTrialPdf?: boolean;
   initialSection?: 'root' | 'dossiers' | 'pdfs';
   onInspectDossier?: (dossierId: string) => void;
   onOpenMinseokPdf: () => void;
   onOpenDnaPdf: (pageId: 'wangho-dna-pdf-1' | 'wangho-dna-pdf-2') => void;
+  onOpenTrialPdf?: () => void;
 }
 
 type FilesCategoryFilter = 'all' | 'dossiers' | 'pdfs';
 
 interface StoredPdfEntry {
-  id: 'precinct-dossiers' | 'minseok-friends-pdf' | 'wangho-dna-pdf-1' | 'wangho-dna-pdf-2';
+  id:
+    | 'precinct-dossiers'
+    | 'minseok-friends-pdf'
+    | 'wangho-dna-pdf-1'
+    | 'wangho-dna-pdf-2'
+    | 'ch15-jaehyuk-trial-pdf';
   title: string;
   subtitle: string;
   sender: string;
@@ -43,10 +50,12 @@ export const FilesApp: React.FC<FilesAppProps> = ({
   profiles,
   hasMinseokPdf,
   hasWanghoDnaPdfs,
+  hasTrialPdf = false,
   initialSection = 'root',
   onInspectDossier,
   onOpenMinseokPdf,
   onOpenDnaPdf,
+  onOpenTrialPdf,
 }) => {
   const [activeFolder, setActiveFolder] = useState<'root' | 'dossiers'>(
     initialSection === 'dossiers' && dossiersUnlocked ? 'dossiers' : 'root'
@@ -109,6 +118,16 @@ export const FilesApp: React.FC<FilesAppProps> = ({
         }
       );
     }
+    if (hasTrialPdf) {
+      items.push({
+        id: 'ch15-jaehyuk-trial-pdf',
+        title: 'Preliminary_Judicial_Summary_Park_Jaehyuk.pdf',
+        subtitle: 'Seoul Central District Court · Case No. 2026-CR-08942',
+        sender: 'Sent by Lee Sanghyeok · WhatsApp',
+        badge: 'Judicial Summary',
+        kind: 'pdf',
+      });
+    }
     return items;
   }, [
     dossiersUnlocked,
@@ -116,6 +135,7 @@ export const FilesApp: React.FC<FilesAppProps> = ({
     hasMinseokPdf,
     profiles.length,
     hasWanghoDnaPdfs,
+    hasTrialPdf,
   ]);
 
   const normalizedQuery = query.trim().toLowerCase();
@@ -154,6 +174,8 @@ export const FilesApp: React.FC<FilesAppProps> = ({
       setActiveFolder('dossiers');
     } else if (id === 'minseok-friends-pdf') {
       onOpenMinseokPdf();
+    } else if (id === 'ch15-jaehyuk-trial-pdf') {
+      onOpenTrialPdf?.();
     } else {
       onOpenDnaPdf(id);
     }

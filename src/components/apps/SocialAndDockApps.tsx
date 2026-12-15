@@ -58,6 +58,7 @@ import {
   getSpeakerColorClass,
 } from '../../utils/speakerColors';
 import { playPageTurnSound } from '../../utils/sounds';
+import { resolveAssetUrl } from '../../utils/assets';
 
 const SANGHYEOK_ACCOUNT = CHARACTER_ACCOUNTS.find((a) => a.id === 'sanghyeok');
 const SORTED_CHARACTER_ACCOUNTS = [...CHARACTER_ACCOUNTS].sort((a, b) => {
@@ -957,7 +958,7 @@ export const XApp: React.FC<{
               className="pointer-events-none absolute bottom-20 left-4 z-40 w-[92px] overflow-hidden rounded-xl border-[2.5px] border-white bg-white shadow-[0_14px_34px_rgba(0,0,0,0.38)]"
             >
               <img
-                src={screenshotPreviewUrl}
+                src={resolveAssetUrl(screenshotPreviewUrl) ?? screenshotPreviewUrl}
                 alt="Post screenshot"
                 className="aspect-[9/16] w-full object-cover object-top"
               />

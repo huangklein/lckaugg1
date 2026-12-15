@@ -1359,4 +1359,12 @@ export const UI_KO: TranslationDictionary = {
   'Tap to open in Voice Memos': '탭하여 음성 메모에서 열기',
   'Ryu Minseok': '류민석',
   'Audio File · Interrogation Log': '음성 파일 · 신문 녹취록',
+  'GGUH Labs · Full Siblings DNA Analysis': '경관대병원 검사실 · 친형제 DNA 분석',
+  'Preliminary_Judicial_Summary_Park_Jaehyuk.pdf': '예비_사법_요약보고서_박재혁.pdf',
+  'Seoul Central District Court · Case No. 2026-CR-08942':
+    '서울중앙지방법원 · 사건번호 2026-CR-08942',
+  'Sent by Lee Sanghyeok · WhatsApp': '이상혁이 보냄 · WhatsApp',
+  'Sent by Lee Sanghyeok': '이상혁이 보냄',
+  'Judicial Summary': '사법 요약 보고서',
+  'Judicial summary PDF saved to Files': '사법 요약 PDF가 파일 앱에 저장되었습니다',
 };

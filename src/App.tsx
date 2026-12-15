@@ -29822,6 +29822,15 @@ export default function App() {
                             )
                           )
                         }
+                        hasTrialPdf={
+                          (selectedChapter === 15 && ch15SuhwanCompleted) ||
+                          chats.some((c) =>
+                            c.messages.some(
+                              (m) =>
+                                m.pdfAttachment?.id === 'ch15-jaehyuk-trial-pdf'
+                            )
+                          )
+                        }
                         onInspectDossier={() => {
                           if (selectedChapter === 3) {
                             setCheckedDossierInCh3(true);
@@ -29834,6 +29843,7 @@ export default function App() {
                           setCh10MinseokPdfOpen(true);
                         }}
                         onOpenDnaPdf={(pageId) => setWanghoDnaPdfPage(pageId)}
+                        onOpenTrialPdf={() => setCh15TrialPdfOpen(true)}
                       />
                     )}
                     {activeApp === 'pdfs' && (
@@ -29847,9 +29857,26 @@ export default function App() {
                         }}
                         showDnaReportPdfs={
                           selectedChapter >= 12 ||
-                          (selectedChapter === 11 && ch11WanghoAfternoonCompleted)
+                          (selectedChapter === 11 && ch11WanghoAfternoonCompleted) ||
+                          chats.some((c) =>
+                            c.messages.some(
+                              (m) =>
+                                m.pdfAttachment?.id === 'wangho-dna-pdf-1' ||
+                                m.pdfAttachment?.id === 'wangho-dna-pdf-2'
+                            )
+                          )
                         }
                         onOpenDnaPdf={(pageId) => setWanghoDnaPdfPage(pageId)}
+                        showTrialPdf={
+                          (selectedChapter === 15 && ch15SuhwanCompleted) ||
+                          chats.some((c) =>
+                            c.messages.some(
+                              (m) =>
+                                m.pdfAttachment?.id === 'ch15-jaehyuk-trial-pdf'
+                            )
+                          )
+                        }
+                        onOpenTrialPdf={() => setCh15TrialPdfOpen(true)}
                       />
                     )}
                     {activeApp === 'photos' && (
@@ -38089,6 +38116,9 @@ export default function App() {
                 pages={CH15_JAEHYUK_TRIAL_PDF_PAGES}
                 initialPageId="ch15-jaehyuk-trial-pdf"
                 subtitle="Seoul Central District Court · Case No. 2026-CR-08942"
+                downloadToastMessage="Judicial summary PDF saved to Files"
+                isDownloaded={savedPdfDownloaded}
+                onDownload={() => setSavedPdfDownloaded(true)}
                 onClose={() => setCh15TrialPdfOpen(false)}
               />
             )}

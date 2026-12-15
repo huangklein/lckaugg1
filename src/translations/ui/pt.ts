@@ -286,4 +286,50 @@ export const UI_PT: TranslationDictionary = {
   'Completed': 'Concluído',
   'Dismiss': 'Dispensar',
   'Open App': 'Abrir App',
+
+  // === PDF Viewer, DNA Report & Judicial Summary ===
+  'All Files': 'Todos os Arquivos',
+  'Sent PDFs': 'PDFs Enviados',
+  'Folders': 'Pastas',
+  'Interrogation Dossiers': 'Dossiês de Interrogatório',
+  'Received PDFs & Files': 'PDFs e Arquivos Recebidos',
+  'Dossier Archives': 'Arquivos de Dossiês',
+  'No matching files found': 'Nenhum arquivo correspondente encontrado',
+  'No documents stored yet': 'Nenhum documento salvo ainda',
+  'Try another file name or keyword.': 'Tente outro nome de arquivo ou palavra-chave.',
+  'Dossier archives and PDFs sent to your phone will automatically be stored here.':
+    'Arquivos de dossiês e PDFs enviados para o seu celular ficarão salvos aqui automaticamente.',
+  'GGUH Labs · Verified PDF': 'Laboratório GGUH · PDF Verificado',
+  'GGUH Labs · Full Siblings DNA Analysis':
+    'Laboratório GGUH · Análise de DNA de Irmãos Biológicos',
+  'Full Siblings Analysis · Tested Samples & Loci':
+    'Análise de Irmãos Biológicos · Amostras e Loci Testados',
+  'Full Siblings DNA Analysis · Page 1 · Tap to view & zoom':
+    'Análise de DNA de Irmãos Biológicos · Pág. 1 · Toque para ver e ampliar',
+  'Full Siblings DNA Analysis · Page 2 · Tap to view & zoom':
+    'Análise de DNA de Irmãos Biológicos · Pág. 2 · Toque para ver e ampliar',
+  'Kinship Calculation (98.50%) · Conclusion':
+    'Cálculo de Parentesco (98,50%) · Conclusão',
+  'Kinship Calculation (98.50%) · Lab Conclusion':
+    'Cálculo de Parentesco (98,50%) · Conclusão do Laboratório',
+  'DNA report PDFs saved to Files': 'PDFs do exame de DNA salvos em Arquivos',
+  'Preliminary Judicial Summary - State v. Park Jaehyuk':
+    'Resumo Judicial Preliminar - Estado vs. Park Jaehyuk',
+  'Seoul Central District Court · Tap to view & zoom':
+    'Tribunal Distrital Central de Seul · Toque para ver e ampliar',
+  'Seoul Central District Court · Case No. 2026-CR-08942':
+    'Tribunal Distrital Central de Seul · Processo Nº 2026-CR-08942',
+  'Sent by Lee Sanghyeok · WhatsApp': 'Enviado por Lee Sanghyeok · WhatsApp',
+  'Sent by Lee Sanghyeok': 'Enviado por Lee Sanghyeok',
+  'Judicial Summary': 'Resumo Judicial',
+  'Judicial summary PDF saved to Files': 'PDF da sentença judicial salvo em Arquivos',
+  'Drag to pan · Double-tap reset': 'Arraste para mover · Toque duplo para redefinir',
+  'Pinch or double-tap to zoom': 'Faça pinça ou toque duplo para ampliar',
+  'Reset zoom': 'Redefinir zoom',
+  'Fit': 'Ajustar',
+  'Download PDF': 'Baixar PDF',
+  'Close PDF': 'Fechar PDF',
+  'Download': 'Baixar',
+  'Page 1': 'Página 1',
+  'Page 2': 'Página 2',
 };

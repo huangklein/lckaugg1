@@ -11,6 +11,7 @@ import {
   RotateCcw,
 } from 'lucide-react';
 import { MinseokFriendProfile } from '../../types/phone';
+import { resolveAssetUrl } from '../../utils/assets';
 
 interface PdfViewerModalProps {
   title: string;
@@ -267,6 +268,7 @@ interface ImagePdfViewerModalProps {
   pages: ImagePdfPage[];
   initialPageId: string;
   subtitle?: string;
+  downloadToastMessage?: string;
   isDownloaded?: boolean;
   onDownload?: () => void;
   onClose: () => void;
@@ -276,6 +278,7 @@ export const ImagePdfViewerModal: React.FC<ImagePdfViewerModalProps> = ({
   pages,
   initialPageId,
   subtitle = 'GGUH Labs · Verified PDF',
+  downloadToastMessage = 'DNA report PDFs saved to Files',
   isDownloaded = false,
   onDownload,
   onClose,
@@ -314,6 +317,8 @@ export const ImagePdfViewerModal: React.FC<ImagePdfViewerModalProps> = ({
     () => pages.find((p) => p.id === activePageId) ?? pages[0],
     [pages, activePageId]
   );
+  const resolvedActiveImageUrl =
+    resolveAssetUrl(activePage?.imageUrl) ?? activePage?.imageUrl;
 
   const clampPan = (nextX: number, nextY: number, targetZoom: number) => {
     if (targetZoom <= 1.01) return { x: 0, y: 0 };
@@ -431,7 +436,7 @@ export const ImagePdfViewerModal: React.FC<ImagePdfViewerModalProps> = ({
 
   const handleDownloadClick = () => {
     onDownload?.();
-    setToastMessage('DNA report PDFs saved to Files');
+    setToastMessage(downloadToastMessage);
     setTimeout(() => {
       setToastMessage(null);
     }, 2800);
@@ -558,7 +563,7 @@ export const ImagePdfViewerModal: React.FC<ImagePdfViewerModalProps> = ({
           className="flex max-h-full w-full items-center justify-center"
         >
           <img
-            src={activePage.imageUrl}
+            src={resolvedActiveImageUrl}
             alt={activePage.fileName}
             draggable={false}
             className="max-h-[470px] w-full rounded-lg border border-white/15 bg-white object-contain shadow-[0_18px_45px_rgba(0,0,0,0.7)]"
