@@ -4,7 +4,7 @@ id: narration-ch13-woods-split
 chapter: 13
 title: 숲 — 갈라진 길과 능선로
 location: 캠퍼스 숲 · 어두운 오솔길
-dateTime: Mon, Nov 2 · 02:33
+dateTime: 11월 2일 (월) · 02:33
 summary: 나무 사이에서 재혁을 놓친 뒤, 수환이 무너져 내린다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

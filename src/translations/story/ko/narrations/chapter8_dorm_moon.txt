@@ -4,7 +4,7 @@ id: narration-ch8-dorm-moon
 chapter: 8
 title: 304호 기숙사 — 문의 고발
 location: 304호 기숙사 · 거실
-dateTime: Wed, Oct 28 · 15:00
+dateTime: 10월 28일 (수) · 15:00
 summary: 오후 3시 지친 몸으로 304호 기숙사에 돌아온 상혁과 현준은 문과 마주친다. 문은 둘 중 하나가 토끼 살인마라고 몰아세우며, 창밖으로 토끼 살인마가 기숙사에 들어오려던 걸 경찰에 신고했다고 밝히고 오늘 당장 이사 나가겠다고 선언한다.
 image: /assets/media/moonsacusation_98d47330.jpg
 

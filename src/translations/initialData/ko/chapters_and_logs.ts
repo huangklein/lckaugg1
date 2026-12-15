@@ -212,6 +212,94 @@ const translations: InitialDataTranslationMap = {
   'Also, did you manage to talk to Minseok yet?': '그리고 민석이랑은 연락 닿았어?',
   "Can't today, sorry. I have some errands to run right after class.":
     '미안, 오늘은 안 될 것 같아. 수업 끝나자마자 처리할 볼일이 좀 있어서.',
+  // === Email Bodies & Addendums ===
+  [`Officer Lee Sanghyeok,
+
+I approached Shin Jaewon separately away from Shin Eunhee just as you asked. He just responded with the formal submission below and attached the records he kept aside over the years.
+
+Come down to the precinct right away so we can check the hospital birth records, baby footprints, and childhood photographs together in person before Eunhee pulls the family out of town.
+
+Inspector Kang Minhyeok
+Special Investigation Division · Gyeong-gwan
+
+---------- Forwarded Message ----------
+From: Shin Jaewon <jaewon.shin@naver.com>
+Subject: Documents Submission - Shin Jaewon
+
+To Inspector Kang
+Special Investigation Division
+
+I saw that you have new information regarding my case. I am writing to formally provide the requested records concerning my biological son, Shin Seungmin (formerly registered under my family name prior to his disappearance).
+
+Twenty-two years ago, while our household employed a live-in housekeeper—the woman later identified in connection with the Gyeong-gwan case—my son vanished during a family trip to the coast. What truly happened at the beach that day is something that has haunted me ever since: I made a mistake of briefly stepping away from the shoreline while I was supposed to be watching him near the promenade. Within minutes, Seungmin were gone. Because the tide was rising rapidly and a sudden storm swept the coast that afternoon, local authorities immediately assumed he had wandered into the water and drowned, while believing the housekeeper had simply fled in panic to avoid criminal negligence charges.
+
+From 2002 to 2008, the official investigation treated his disappearance purely as an accidental drowning, focusing entirely on coastal searches and maritime recovery rather than a kidnapping. Despite my repeated pleas to investigate the housekeeper's background and trace her movements, the local police closed the active search after the first year due to a lack of physical evidence. I spent those six years hiring private investigators and following dead-end leads on my own, while my wife, Shin Eunhee, suffered a severe psychological breakdown. She endured immense grief and trauma over his disappearance for those six long years, until we eventually made the decision in 2009 to adopt another child in order to help rebuild our family and give her a reason to move forward.
+
+To cope with the initial loss, her mind settled on the belief that our son had drowned that day. Watching her fragile state, I made the painful decision not to contradict her version of events or press the matter where she could hear it. However, I never believed my son was dead, and I have privately hoped and searched for any trace of him ever since.
+
+I am fully committed to continuing this investigation and uncovering the full truth of what happened to him after that day. Attached to this correspondence, I am submitting his original hospital birth records, baby footprints, and childhood photographs to assist with your official identity verification. Please handle this matter with the utmost discretion regarding my wife's health, as learning the truth under these circumstances would completely shatter her.
+
+Sincerely,
+Shin Jaewon`]: `이상혁 순경님,
+
+요청하신 대로 신은희 씨와 떨어진 자리에서 신재원 씨에게 따로 접촉했습니다. 방금 아래와 같은 공식 진술 회신과 함께, 그간 따로 보관해 두었던 기록들을 첨부해 보내왔습니다.
+
+신은희 씨가 가족들을 데리고 도시를 떠나기 전에, 병원 출생 기록과 아기 발도장, 어린 시절 사진들을 직접 함께 확인할 수 있도록 즉시 경찰서로 내려와 주십시오.
+
+강민혁 경감
+경관경찰서 특수수사팀
+
+---------- 전달된 메시지 ----------
+보낸 사람: 신재원 <jaewon.shin@naver.com>
+제목: 문서 제출 - 신재원
+
+강 경감님께
+특수수사팀 귀하
+
+제 사건과 관련해 새로운 정보를 확보하셨다는 연락을 받았습니다. 실종 전 제 호적에 올라 있던 친아들 신승민에 대해 요청하신 기록을 공식적으로 제출하고자 글을 올립니다.
+
+22년 전, 저희 집에서 입주 가정부로 일하던 여성—후에 경관 사건과 연루된 인물로 밝혀진 바로 그 사람—과 함께 해안가로 가족 여행을 갔던 날 아들이 실종되었습니다. 그날 해변에서 실제로 있었던 일은 지금까지도 저를 괴롭히고 있습니다. 산책로 근처에서 아이를 지켜보고 있어야 했는데, 잠시 해안가에서 자리를 비운 제 실수였습니다. 불과 몇 분 만에 승민이는 사라지고 말았습니다. 그날 오후 밀물이 빠르게 차오르고 갑작스러운 폭풍까지 해안을 덮친 탓에, 지역 당국은 아이가 물에 들어가 익사한 것으로 곧바로 단정 지었고 가정부 역시 과실치사 혐의를 피하려고 겁에 질려 도주한 것으로 판단했습니다.
+
+2002년부터 2008년까지 공식 수사는 아이의 실종을 유괴가 아닌 단순 익사 사고로만 취급하며 해안 수색과 해상 수습에만 매달렸습니다. 가정부의 신원을 조사하고 행적을 추적해 달라고 거듭 애원했지만, 지역 경찰은 물증이 부족하다는 이유로 첫해가 지나자 적극 수색을 종결했습니다. 저는 그 6년 동안 사설탐정을 고용하고 막다른 단서들을 홀로 쫓았으며, 제 아내 신은희는 심각한 정신적 붕괴를 겪었습니다. 아들을 잃은 지독한 슬픔과 트라우마 속에서 6년이라는 긴 세월을 버텨내던 끝에, 2009년 저희는 가정을 다시 일으키고 아내에게 앞으로 나아갈 이유를 만들어 주기 위해 다른 아이를 입양하기로 결심했습니다.
+
+처음 상실감을 감당하기 위해 아내의 마음은 아들이 그날 물에 빠져 죽었다는 믿음으로 굳어져 버렸습니다. 위태로운 아내의 상태를 지켜보며, 저는 아내가 듣는 앞에서 그 기억을 반박하거나 진실을 캐묻지 않겠다는 고통스러운 결정을 내릴 수밖에 없었습니다. 하지만 저는 아들이 죽었다고 믿은 적이 단 한 번도 없으며, 그날 이후 지금까지도 몰래 희망을 품고 아이의 흔적을 찾아왔습니다.
+
+저는 이 수사가 계속 이어져 그날 이후 아이에게 무슨 일이 일어났는지 온전한 진실이 밝혀지기를 간절히 바라고 있습니다. 이 메일에 공식 신원 확인에 도움이 되도록 아이의 원본 병원 출생 기록과 아기 발도장, 어린 시절 사진들을 첨부해 제출합니다. 다만 이런 상황에서 진실을 알게 되면 아내가 완전히 무너져 내릴 수 있으므로, 아내의 건강을 고려해 이 사안을 각별히 신중하게 다루어 주시기를 부탁드립니다.
+
+신재원 드림`,
+  "16:05 Update: Inspector Kang replied after reaching out to Geumjae's father, Shin Jaewon, separately—forwarding Jaewon's formal submission detailing how their biological son, Shin Seungmin, vanished at the coast twenty-two years ago while the housekeeper was employed by their family, along with hospital birth records, baby footprints, and childhood photographs. Kang asked me to come down to the precinct immediately so we can examine the documents together in person.":
+    '16:05 업데이트: 강 경위님이 금재의 아버지 신재원에게 따로 접촉한 뒤 답장을 보냈다—가정부가 집에서 일하던 22년 전 해안가에서 친아들 신승민이 실종된 경위를 담은 공식 제출서와 병원 출생 기록, 아기 발도장, 어린 시절 사진들이 첨부되어 있었다. 경위님은 직접 서류를 함께 검토하기 위해 당장 경찰서로 내려와 달라고 요청했다.',
+
+  // === Additional Narration Asset Metadata (Titles & Summaries) ===
+  "Sanghyeok brings Minhyung's box to Minseok's address and meets Kim Hyukkyu at the door, learning Minseok vanished after a fight.":
+    '상혁은 민형의 상자를 들고 민석의 집을 찾아가 현관에서 김혁규를 만나, 민석이 싸운 뒤 사라졌다는 사실을 알게 된다.',
+  'Returning to Dorm 304 exhausted at 15:00, Sanghyeok and Hyunjoon are confronted by Moon, who accuses them of being the Bunny Killer, admits he reported seeing the Bunny Killer through the window trying to get into the dorm, and declares he is moving out today.':
+    '오후 3시 지친 몸으로 기숙사 304호에 돌아온 상혁과 현준은 문과 마주친다. 문은 둘 중 하나가 토끼 살인마라고 몰아세우며, 창밖으로 토끼 살인마가 기숙사에 들어오려던 걸 경찰에 신고했다고 밝히고 오늘 당장 이사 나가겠다고 선언한다.',
+  "At noon, Sanghyeok brings Minhyung's bag to the university library, glimpses Jaehyuk hurrying away from a terminal displaying a medical article, and drives Minseok home—only for Minseok to rush into a corner minimarket and leave his unlocked phone on the passenger seat.":
+    '정오에 민형의 가방을 대학 도서관으로 가져다주던 상혁은 의학 논문이 떠 있는 단말기에서 급히 자리를 뜨는 시우를 목격하고, 민석을 집에 태워다 준다. 잠시 편의점에 들어간 민석은 잠금이 풀린 휴대전화를 조수석에 남겨두고 내린다.',
+  "Sanghyeok locks Minseok's phone and sets it back on the passenger seat seconds before he returns from the minimarket. Outside his building, Minseok drops his detached act—admitting he knows Sanghyeok is investigating, swearing he only wants revenge for the two people he lost, and giving Sanghyeok one more chance.":
+    '편의점에서 돌아오기 몇 초 전 상혁은 민석의 휴대전화를 잠그고 조수석에 도로 내려놓는다. 건물 앞에 도착하자 민석은 담담한 가면을 벗고, 상혁이 수사 중이라는 사실을 알고 있다며 복수를 위해 돕고 싶다면서 한 번의 기회를 더 주겠다고 말한다.',
+  "Sanghyeok walked through the city streets that late afternoon. On the way back to his own place, he passed by Suhwan's residence.":
+    '늦은 오후 상혁은 도시 거리를 걸었다. 집으로 돌아가는 길에 그는 수환의 집 앞을 지나가게 된다.',
+  'Central Precinct — Request': '중앙경찰서 — 요청',
+  'Sitting at his precinct desk, Sanghyeok hears someone in the lobby.':
+    '경찰서 책상에 앉아 있던 상혁은 로비에서 들려오는 목소리를 듣는다.',
+  "After Shin Eunhee storms out of the precinct, Sanghyeok steps out from behind the two-way mirror to share his theory about Eunhee's past.":
+    '신은희가 경찰서를 박차고 나간 뒤, 상혁은 양면 거울 뒤에서 나와 은희의 과거에 대한 가설을 공유한다.',
+  "After searching fruitlessly for Suhwan's route, Sanghyeok receives a muted pocket call from Minseok inside Kyu's bathroom as the Bunny Killer breaks down the door.":
+    '수환의 이동 경로를 헛되이 수색하던 상혁은, 토끼 살인마가 문을 부수는 가운데 규의 집 화장실에서 걸려 온 민석의 음소거 전화를 받는다.',
+  "After Minseok's call, Sanghyeok brings himself to Wooje’s house, finding four broken friends in the room.":
+    '민석의 전화를 받은 뒤, 상혁은 우제의 집으로 향하고 방 안의 부서져 버린 네 친구를 마주한다.',
+  "Twenty minutes after chatting with Sanghyeok, Wangho calls secretly from outside Siwoo's apartment building.":
+    '상혁과 대화한 지 20분 뒤, 왕호가 시우의 아파트 건물 밖에서 몰래 전화를 건다.',
+  'After talking to Minseok about the gun, Sanghyeok walks deep into the forest to the end of the muddy tire tracks and finds an empty parked car in the middle of nowhere. Hearing movement nearby, he discovers deep boot prints replacing the tire marks, switches off his flashlight to track them by faint moonlight, and creeps closer until he sees Wangho lying on the ground—and across from him, the Bunny Killer with his own eyes for the first time.':
+    '총에 대해 민석과 이야기한 뒤 숲 깊숙이 진흙 타이어 자국 끝까지 걸어간 상혁은 인적 없는 곳에 세워진 빈 차를 발견한다. 근처에서 나는 인기척을 듣고 타이어 자국을 대신하는 깊은 부츠 자국을 따라 손전등을 끈 채 달빛에만 의지해 접근한 그는, 땅에 쓰러져 있는 왕호와 그 맞은편에 서 있는 토끼 살인마를 처음으로 두 눈으로 직접 마주한다.',
+  "Sanghyeok creeps up to the clearing where Wangho and the masked killer are arguing, steps out when the killer aims a gun at Wangho, reveals that Shin Eunhee—not the original Rabbit Killer—is his real mother and Geumjae is not his brother, before Mingyu bursts out of the trees shouting Siwoo's name.":
+    '상혁은 왕호와 가면 쓴 살인마가 다투는 공터로 다가가 살인마가 왕호에게 총을 겨누자 모습을 드러낸다. 그리고 원조 토끼 살인마가 아닌 신은희가 그의 친어머니이며 금재는 동생이 아니라고 폭로하지만, 바로 그때 민규가 시우의 이름을 외치며 숲에서 튀어나온다.',
+  "Tears stream down Jaehyuk's face as Suhwan refuses to believe he killed anyone and Siwoo accuses him over Dohyeon; Jaehyuk confirms there was no misunderstanding before Sanghyeok reveals that Jaehyuk switched the DNA tests and that Suhwan is actually Wangho's stolen brother—leading Jaehyuk to confess everything his grandmother told him.":
+    '가면 벗은 재혁의 얼굴에 눈물이 흐르는 가운데 수환은 그가 사람을 죽였을 리 없다며 부정하고, 시우는 도현의 죽음으로 그를 추궁한다. 재혁이 오해는 없다고 인정한 뒤, 상혁은 재혁이 유전자 검사를 바꿔치기했고 수환이 바로 왕호의 잃어버린 동생임을 폭로한다.',
+  'After losing sight of Jaehyuk in the trees, Suhwan breaks down.':
+    '나무 사이에서 재혁을 놓친 뒤, 수환이 무너져 내린다.',
 };
 
 export default translations;

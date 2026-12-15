@@ -127,6 +127,8 @@ const KO_PATTERNS: Array<[RegExp, string]> = [
   [/^Minseok's Phone\s*·\s*Ch\.\s*(\d+)$/i, '민석의 휴대폰 · 챕터 $1'],
   [/^(\d+)\s+Items?$/i, '$1개 항목'],
   [/^(\d+)\s+Files?$/i, '파일 $1개'],
+  [/^(\d+)\s+Memos?$/i, '메모 $1개'],
+  [/^(\d+)\s+scenes?$/i, '장면 $1개'],
   [/^(\d+)\s+messages?$/i, '메시지 $1개'],
   [/^(\d+)\s+unread$/i, '읽지 않음 $1개'],
   [/^(\d+)\s+updates?$/i, '업데이트 $1건'],

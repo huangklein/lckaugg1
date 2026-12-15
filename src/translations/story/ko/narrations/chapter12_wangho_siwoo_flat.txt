@@ -4,7 +4,7 @@ id: narration-ch12-wangho-siwoo-flat
 chapter: 12
 title: 어디야?
 location: 500동 기숙사 · 시우의 아파트
-dateTime: Sun, Nov 1 · 22:10
+dateTime: 11월 1일 (일) · 22:10
 summary: 상혁과 대화한 지 20분 뒤, 왕호가 시우의 아파트 건물 밖에서 몰래 전화를 건다.
 image: /assets/media/whereareyou_ffb68388.jpg
 

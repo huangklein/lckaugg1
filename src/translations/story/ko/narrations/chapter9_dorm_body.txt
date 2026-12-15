@@ -4,7 +4,7 @@ id: narration-ch9-dorm-bloody-scene
 chapter: 9
 title: 304호 기숙사 — 피 묻은 방
 location: 304호 기숙사 동
-dateTime: Thu, Oct 29 · 22:00
+dateTime: 10월 29일 (목) · 22:00
 summary: 밤에 304호 기숙사로 돌아온 상혁은 텅 빈 복도와 반쯤 열린 문, 그리고 방 안의 다량의 혈흔을 발견한다. 밖으로 뛰쳐나온 그는 안에 들어가 자신을 의심하는 현준과, 둘 다 수업을 빠졌다고 폭로하는 진성을 차례로 마주친다.
 
 ---

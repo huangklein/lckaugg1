@@ -4,7 +4,7 @@ id: narration-ch11-precinct-eunhee
 chapter: 11
 title: 중부경찰서 — 요청
 location: 중부경찰서
-dateTime: Sat, Oct 31 · 11:35
+dateTime: 10월 31일 (토) · 11:35
 summary: 경찰서 책상에 앉아 있던 상혁은 로비에서 들려오는 목소리를 듣는다.
 image: /assets/media/Precintchap11_1bb5c10a.jpg
 

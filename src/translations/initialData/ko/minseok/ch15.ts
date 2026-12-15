@@ -45,7 +45,7 @@ const translations: TranslationDictionary = {
     '"이미 너무 신세를 많이 졌는데 이런 부탁까지 드려서 정말 죄송하지만요,"',
   'Suhwan began, rushing his words slightly.': '수환이가 말을 조금 서두르며 꺼냈다.',
   '"Buses to the capital take forever, and if I disappear for a whole day, Wangho is going to ask where I\'m going. Could you... maybe give me a ride there and back? Just for the visit?"':
-    '"수도권 가는 버스는 너무 오래 걸리고, 하루 종일 사라지면 왕호 형이 어디 가냐고 물어볼 거예요. 혹시... 왕복으로 차 좀 태워주실 수 있나요? 면회 갈 때만이라도요?"',
+    '"서울 가는 버스는 너무 오래 걸리고, 하루 종일 사라지면 왕호 형이 어디 가냐고 물어볼 거예요. 혹시... 왕복으로 차 좀 태워주실 수 있나요? 면회 갈 때만이라도요?"',
   "Sanghyeok studied the younger boy's face.": '상혁은 아이의 얼굴을 조용히 살폈다.',
   '"You haven\'t told him yet?"': '"아직 얘기도 안 한 거야?"',
   '"I don\'t know what to tell him... He\'s been trying so hard to protect me and give me a normal life."':

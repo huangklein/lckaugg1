@@ -4,7 +4,7 @@ id: narration-ch11-kyu-rescue
 chapter: 11
 title: 규의 집
 location: 규의 집 · 숲 경계
-dateTime: Sat, Oct 31 · 19:30
+dateTime: 10월 31일 (토) · 19:30
 summary: 수환의 이동 경로를 헛되이 수색하던 상혁은, 토끼 살인마가 문을 부수는 가운데 규의 집 화장실에서 걸려 온 민석의 음소거 전화를 받는다.
 image: /assets/media/ch7kyushouse_a35d76ac.jpg
 

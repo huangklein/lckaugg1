@@ -4,7 +4,7 @@ id: narration-ch10-suhwan-arrest
 chapter: 10
 title: 저녁 거리
 location: 경관 주거지 골목
-dateTime: Fri, Oct 30 · 18:22
+dateTime: 10월 30일 (금) · 18:22
 summary: 늦은 오후 상혁은 도시 거리를 걸었다. 집으로 돌아가는 길에 그는 수환의 집 앞을 지나가게 된다.
 image: /assets/media/Chapter10eveningStreets_88bdc7e2.jpg
 

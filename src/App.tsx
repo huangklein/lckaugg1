@@ -315,6 +315,7 @@ import { LockScreen } from './components/LockScreen';
 import { HomeScreen } from './components/HomeScreen';
 import { SpotlightSearch } from './components/SpotlightSearch';
 import { ControlCenter } from './components/ControlCenter';
+import { useLanguage } from './translations';
 import { LanguageSwitcher } from './translations/LanguageSwitcher';
 import { AnimatedTransitionClock } from './components/AnimatedTransitionClock';
 import { WhatsAppApp } from './components/apps/WhatsAppApp';
@@ -1269,7 +1270,13 @@ function renderCh9BeatText(text: string): React.ReactNode {
   );
 }
 
+const CH11_SUHWAN_TWEET_NEEDLES = [
+  'grandma LOST my birth certificate',
+  '출생증명서를 잃어버리셔서',
+];
+
 export default function App() {
+  const { language } = useLanguage();
   // Chapters & selection (null = Main Screen)
   const [chapters, setChapters] = useState<ChapterInfo[]>(CHAPTERS);
   const [selectedChapter, setSelectedChapter] = useState<number | null>(null);
@@ -8391,12 +8398,11 @@ export default function App() {
     );
   }, [selectedChapter, ch10MinseokDmCompleted, ch10CheckedX]);
 
-  // Reset dismissed sleep thought if player navigates to another app before sleeping
+  // Reset dismissed sleep thought if player navigates into an app before sleeping
   useEffect(() => {
     if (
       selectedChapter === 10 &&
       activeApp !== null &&
-      activeApp !== 'x' &&
       !ch10SleepThoughtDone &&
       !ch10SleepFadeTriggeredRef.current
     ) {
@@ -8404,7 +8410,7 @@ export default function App() {
     }
   }, [selectedChapter, activeApp, ch10SleepThoughtDone]);
 
-  // Chapter 10 Step 7: After checking X -> prompt "I need to sleep, this is a mess. My head hurts."
+  // Chapter 10 Step 7: After checking X and returning to the Home Screen -> prompt "I need to sleep, this is a mess. My head hurts."
   useEffect(() => {
     if (
       selectedChapter !== 10 ||
@@ -8425,16 +8431,15 @@ export default function App() {
       return;
     }
 
-    if (activeApp !== null && activeApp !== 'x') {
+    if (activeApp !== null) {
       return;
     }
 
-    const delayMs = activeApp === 'x' ? 5200 : 600;
     const timer = setTimeout(() => {
       if (ch10SleepThoughtShownRef.current) return;
       ch10SleepThoughtShownRef.current = true;
       setCh10SleepThoughtOpen(true);
-    }, delayMs);
+    }, 550);
 
     return () => clearTimeout(timer);
   }, [
@@ -30413,7 +30418,7 @@ export default function App() {
                         }
                         highlightPostNeedle={
                           selectedChapter === 11 && ch11SuhwanXThoughtDone
-                            ? 'grandma LOST my birth certificate'
+                            ? CH11_SUHWAN_TWEET_NEEDLES
                             : undefined
                         }
                         tweetCaptured={ch11SuhwanTweetCaptured}
@@ -30422,7 +30427,11 @@ export default function App() {
                           ch11SuhwanXThoughtDone &&
                           !ch11SuhwanTweetCaptured
                         }
-                        screenshotPreviewUrl="/assets/media/image_05f27885.png"
+                        screenshotPreviewUrl={resolveAssetUrl(
+                          language === 'ko'
+                            ? '/assets/aistudio/image_e2ad2865.png'
+                            : '/assets/media/image_05f27885.png'
+                        )}
                         onProfileViewChange={setXActiveProfileId}
                         onTweetAnimationChange={setXTweetAnimating}
                         onAttemptLeaveBlockedProfile={() => {
@@ -30446,7 +30455,11 @@ export default function App() {
                                     date: 'Saturday, Oct 31 · 11:09',
                                     location: 'Screenshot · X',
                                     palette: ['#f4f4f5', '#cfd6ff', '#18181b'],
-                                    dataUrl: '/assets/media/image_05f27885.png',
+                                    dataUrl: resolveAssetUrl(
+                                      language === 'ko'
+                                        ? '/assets/aistudio/image_e2ad2865.png'
+                                        : '/assets/media/image_05f27885.png'
+                                    ),
                                     favorite: true,
                                     caption:
                                       "Suhwan (@suhwan_gg): 'just found out I was registered way later because my grandma LOST my birth certificate??? no bro how does that even happen'",
@@ -30676,6 +30689,21 @@ export default function App() {
                               selectedChapter === 15 && ch15Dec12Dispatched
                                 ? 16
                                 : selectedChapter;
+                            const isMinseokStalkerPhotoPost =
+                              p.accountId === 'minseok' &&
+                              (p.id === 'ig-minseok-2' ||
+                                Boolean(
+                                  p.imageUrl?.includes(
+                                    '9ac0b778907103c0afe4df6f5aba9ebb'
+                                  )
+                                ));
+                            if (isMinseokStalkerPhotoPost) {
+                              return (
+                                (effectiveSocialChapter === 9 &&
+                                  ch9MinseokReturnSceneCompleted) ||
+                                effectiveSocialChapter >= 10
+                              );
+                            }
                             if (!p.chapters || p.chapters.length === 0) {
                               return p.createdChapter !== undefined
                                 ? effectiveSocialChapter >= p.createdChapter

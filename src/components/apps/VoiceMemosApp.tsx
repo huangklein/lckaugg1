@@ -78,6 +78,12 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
 
   const transcriptEndRef = useRef<HTMLDivElement>(null);
   const replayTranscriptEndRef = useRef<HTMLDivElement>(null);
+  const liveScrollContainerRef = useRef<HTMLDivElement>(null);
+  const detailScrollContainerRef = useRef<HTMLDivElement>(null);
+  const liveAutoScrollRef = useRef(true);
+  const detailAutoScrollRef = useRef(true);
+  const lastLiveScrollTopRef = useRef(0);
+  const lastDetailScrollTopRef = useRef(0);
   const finishedLiveRef = useRef(false);
   const completedPlaybackRef = useRef<Set<string>>(new Set());
   const onFinishLiveRef = useRef(onFinishLiveRecording);
@@ -93,6 +99,8 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
   useEffect(() => {
     if (autoStartLive && liveScript) {
       finishedLiveRef.current = false;
+      liveAutoScrollRef.current = true;
+      lastLiveScrollTopRef.current = 0;
       setElapsedSeconds(0);
       setLiveSpeed(1);
       setJustStoppedNotice(false);
@@ -107,6 +115,8 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
     if (!initialRecordingId) return;
     const match = recordings.find((r) => r.id === initialRecordingId);
     if (!match) return;
+    detailAutoScrollRef.current = Boolean(autoPlayInitial);
+    lastDetailScrollTopRef.current = 0;
     setSelectedRecordingId(match.id);
     setJustStoppedNotice(false);
     setMailSavedNotice(savedNoticeRecordingId === match.id);
@@ -205,20 +215,49 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
         : selectedRecording.lines
       : [];
 
+  const handleLiveTranscriptScroll = () => {
+    const el = liveScrollContainerRef.current;
+    if (!el) return;
+    const currentTop = el.scrollTop;
+    const distanceFromBottom = el.scrollHeight - currentTop - el.clientHeight;
+    if (currentTop < lastLiveScrollTopRef.current - 2) {
+      liveAutoScrollRef.current = false;
+    } else if (distanceFromBottom <= 36) {
+      liveAutoScrollRef.current = true;
+    }
+    lastLiveScrollTopRef.current = currentTop;
+  };
+
+  const handleDetailTranscriptScroll = () => {
+    const el = detailScrollContainerRef.current;
+    if (!el) return;
+    const currentTop = el.scrollTop;
+    const distanceFromBottom = el.scrollHeight - currentTop - el.clientHeight;
+    if (currentTop < lastDetailScrollTopRef.current - 2) {
+      detailAutoScrollRef.current = false;
+    } else if (distanceFromBottom <= 36) {
+      detailAutoScrollRef.current = true;
+    }
+    lastDetailScrollTopRef.current = currentTop;
+  };
+
   useEffect(() => {
-    if (mode === 'recording-live') {
-      transcriptEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    if (mode !== 'recording-live' || !liveAutoScrollRef.current) return;
+    const el = liveScrollContainerRef.current;
+    if (el) {
+      el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
     }
   }, [liveVisibleLines.length, mode]);
 
   useEffect(() => {
-    if (
-      mode === 'detail' &&
-      (isPlayingBack || showFullReplay || (selectedRecording && playbackSeconds >= selectedRecording.durationSeconds))
-    ) {
-      replayTranscriptEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    if (mode !== 'detail' || !isPlayingBack || showFullReplay || !detailAutoScrollRef.current) {
+      return;
     }
-  }, [detailVisibleLines.length, mode, isPlayingBack, showFullReplay, playbackSeconds, selectedRecording]);
+    const el = detailScrollContainerRef.current;
+    if (el) {
+      el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
+    }
+  }, [detailVisibleLines.length, mode, isPlayingBack, showFullReplay]);
 
   const handleStopLiveEarly = () => {
     if (!liveScript || finishedLiveRef.current) return;
@@ -323,7 +362,11 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
         </div>
 
         {/* Live Transcript Feed */}
-        <div className="no-scrollbar flex-1 space-y-2.5 overflow-y-auto px-4 py-3.5">
+        <div
+          ref={liveScrollContainerRef}
+          onScroll={handleLiveTranscriptScroll}
+          className="no-scrollbar flex-1 space-y-2.5 overflow-y-auto px-4 py-3.5"
+        >
           {isLiveScene ? (
             <>
               {liveVisibleLines.length === 0 ? (
@@ -445,7 +488,11 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
           </div>
         </div>
 
-        <div className="no-scrollbar flex-1 overflow-y-auto px-4 pt-4 pb-6">
+        <div
+          ref={detailScrollContainerRef}
+          onScroll={handleDetailTranscriptScroll}
+          className="no-scrollbar flex-1 overflow-y-auto px-4 pt-4 pb-6"
+        >
           {justStoppedNotice && (
             <div className="mb-3 rounded-lg border border-red-500/35 bg-red-500/12 px-3 py-2 text-[12px] font-medium text-red-200">
               Recording stopped · Saved to Voice Memos
@@ -492,6 +539,7 @@ export const VoiceMemosApp: React.FC<VoiceMemosAppProps> = ({
               <button
                 type="button"
                 onClick={() => {
+                  detailAutoScrollRef.current = true;
                   setShowFullReplay(false);
                   setPlaybackSeconds(0);
                   setIsPlayingBack(true);

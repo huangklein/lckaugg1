@@ -4,7 +4,7 @@ id: narration-ch9-library-ride
 chapter: 9
 title: 테크놀로지 센터 — 잠금 해제된 휴대전화
 location: 경관대 도서관 및 민석의 동네
-dateTime: Thu, Oct 29 · 12:00
+dateTime: 10월 29일 (목) · 12:00
 summary: 정오에 민형의 가방을 대학 도서관으로 가져다주던 상혁은 의학 논문이 떠 있는 단말기에서 급히 자리를 뜨는 시우를 목격하고, 민석을 집에 태워다 준다. 잠시 편의점에 들어간 민석은 잠금이 풀린 휴대전화를 조수석에 남겨두고 내린다.
 image: /assets/media/tecnologycenter_42bb148d.jpg
 

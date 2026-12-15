@@ -1487,16 +1487,32 @@ export function loadRecordingScript(idKey: string): VoiceRecordingItem | null {
   const lineBlocks = hasHeaderMeta ? parsed.slice(1) : parsed;
 
   const lines: VoiceRecordingLine[] = [];
+  let prevRawAt = 0;
+  let prevPacedAt = 0;
+
   lineBlocks.forEach((fields, idx) => {
     const speaker = (fields.speaker ?? fields.falante ?? 'Unknown').trim();
     const text = (fields.text ?? fields.texto ?? '').trim();
-    const atSeconds = parseNumber(fields.atseconds ?? fields.at ?? fields.time, idx * 4 + 1);
+    const rawAt = parseNumber(fields.atseconds ?? fields.at ?? fields.time, idx * 4 + 1);
     if (!text) return;
+
+    let pacedAt: number;
+    if (lines.length === 0) {
+      pacedAt = rawAt <= 0 ? 0 : Math.max(2, Math.round(rawAt * 1.65));
+    } else {
+      const rawGap = Math.max(1, rawAt - prevRawAt);
+      const pacedGap = Math.max(6, Math.round(rawGap * 1.65));
+      pacedAt = prevPacedAt + pacedGap;
+    }
+
+    prevRawAt = rawAt;
+    prevPacedAt = pacedAt;
+
     lines.push({
       id: `${idKey}-line-${idx + 1}`,
       speaker,
       text,
-      atSeconds,
+      atSeconds: pacedAt,
     });
   });
 
@@ -1505,7 +1521,7 @@ export function loadRecordingScript(idKey: string): VoiceRecordingItem | null {
     id: idKey,
     title: (header.title ?? header.titulo ?? 'Voice Recording').trim(),
     date: (header.date ?? header.data ?? 'Oct 24 · 20:52').trim(),
-    durationSeconds: lastAt + 3,
+    durationSeconds: lastAt + 5,
     lines,
   };
 }

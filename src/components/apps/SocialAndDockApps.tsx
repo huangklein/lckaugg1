@@ -268,7 +268,7 @@ export const XApp: React.FC<{
   activeUserAccountId?: string;
   readOnly?: boolean;
   highlightAccountId?: string;
-  highlightPostNeedle?: string;
+  highlightPostNeedle?: string | string[];
   tweetCaptured?: boolean;
   blockLeaveProfile?: boolean;
   screenshotPreviewUrl?: string;
@@ -384,9 +384,14 @@ export const XApp: React.FC<{
 
   const matchesTargetTweet = (post: SocialPost): boolean => {
     if (!highlightAccountId || !highlightPostNeedle) return false;
-    return (
-      post.accountId === highlightAccountId &&
-      post.text.toLowerCase().includes(highlightPostNeedle.toLowerCase())
+    if (post.accountId !== highlightAccountId) return false;
+    const needles = Array.isArray(highlightPostNeedle)
+      ? highlightPostNeedle
+      : [highlightPostNeedle];
+    const lowerText = post.text.toLowerCase();
+    return needles.some(
+      (needle) =>
+        needle.trim().length > 0 && lowerText.includes(needle.toLowerCase())
     );
   };
 

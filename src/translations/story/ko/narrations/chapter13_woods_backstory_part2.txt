@@ -4,7 +4,7 @@ id: narration-ch13-woods-backstory-part2
 chapter: 13
 title: 공터 — 모든 진실 (2부)
 location: 캠퍼스 숲 · 달빛 공터
-dateTime: Mon, Nov 2 · 02:15
+dateTime: 11월 2일 (월) · 02:15
 summary: 재혁은 민형과 경위 자택부터 광희의 창고, 유튜버들, 현준, 경찰관들, 진성, 도현까지 자신이 저지른 모든 살인과 실수를 자백한다. 그때 주머니 속 휴대전화가 울리며 침묵을 깬다—할머니의 전화였다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

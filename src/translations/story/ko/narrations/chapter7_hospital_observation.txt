@@ -4,7 +4,7 @@ id: narration-ch7-hospital-observation
 chapter: 7
 title: 병원 복도
 location: 경관종합병원
-dateTime: Tue, Oct 27 · 19:00
+dateTime: 10월 27일 (화) · 19:00
 summary: 왕호와 함께 금재의 채혈실 밖에서 기다리던 상혁은 익숙한 용의자들을 발견한다.
 image: /assets/media/HospitalHallway_4867ffdc.jpg
 

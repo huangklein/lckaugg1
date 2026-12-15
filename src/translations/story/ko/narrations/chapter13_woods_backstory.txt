@@ -4,7 +4,7 @@ id: narration-ch13-woods-backstory
 chapter: 13
 title: 공터 — 할머니와 화재
 location: 캠퍼스 숲 · 달빛 공터
-dateTime: Mon, Nov 2 · 02:08
+dateTime: 11월 2일 (월) · 02:08
 summary: 재혁은 할머니의 집착과 강제된 항우울제, 악몽, 그리고 일기장이 어떻게 자신을 도현의 열쇠 훔치기와 밴드 차고 방화, 목격자 살해로 몰아넣었는지 무너지듯 자백하고, 왕호는 수환이 진정 잃어버린 동생 윤호임을 깨닫는다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

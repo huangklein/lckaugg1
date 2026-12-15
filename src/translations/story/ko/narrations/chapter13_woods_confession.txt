@@ -4,7 +4,7 @@ id: narration-ch13-woods-confession
 chapter: 13
 title: 공터 — 자백과 형제들
 location: 캠퍼스 숲 · 달빛 공터
-dateTime: Mon, Nov 2 · 02:02
+dateTime: 11월 2일 (월) · 02:02
 summary: 가면 벗은 재혁의 얼굴에 눈물이 흐르는 가운데 수환은 그가 사람을 죽였을 리 없다며 부정하고, 시우는 도현의 죽음으로 그를 추궁한다. 재혁이 오해는 없다고 인정한 뒤, 상혁은 재혁이 유전자 검사를 바꿔치기했고 수환이 바로 왕호의 잃어버린 동생임을 폭로한다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

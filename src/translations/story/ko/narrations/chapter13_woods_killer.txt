@@ -4,7 +4,7 @@ id: narration-ch13-woods-killer
 chapter: 13
 title: 숲 — 타이어 자국의 끝
 location: 캠퍼스 숲 · 깊은 공터 (~3.1 km)
-dateTime: Mon, Nov 2 · 01:36
+dateTime: 11월 2일 (월) · 01:36
 summary: 총에 대해 민석과 이야기한 뒤 숲 깊숙이 진흙 타이어 자국 끝까지 걸어간 상혁은 인적 없는 곳에 세워진 빈 차를 발견한다. 근처에서 나는 인기척을 듣고 타이어 자국을 대신하는 깊은 부츠 자국을 따라 손전등을 끈 채 달빛에만 의지해 접근한 그는, 땅에 쓰러져 있는 왕호와 그 맞은편에 서 있는 토끼 살인마를 처음으로 두 눈으로 직접 마주한다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

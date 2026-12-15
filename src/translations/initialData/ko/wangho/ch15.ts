@@ -78,7 +78,7 @@ const translations: TranslationDictionary = {
   "Sorry, we left quiet so we wouldn't wake you up.": '미안, 너 깨우기 싫어서 조용히 나왔어.',
   "He had something important he needed to take care of and asked me for a ride. We're already wrapping up and heading back soon.":
     '수환이가 꼭 처리해야 할 일이 있어서 태워다 준 거야. 볼일 다 끝나서 곧 돌아갈 거야.',
-  'Wait... did you go to the capital?': '잠깐... 수도권 간 거야?',
+  'Wait... did you go to the capital?': '잠깐... 서울 간 거야?',
   "I'll let him explain everything to you himself once we get home, okay? He's completely safe, I promise.":
     '집에 가면 걔가 직접 다 설명해 줄 거야, 알았지? 다치지 않고 안전하니까 걱정 마.',
   'Alright. I trust you.': '알았어. 형 믿을게.',

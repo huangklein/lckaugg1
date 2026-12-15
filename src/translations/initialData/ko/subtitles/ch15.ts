@@ -17,7 +17,7 @@ const translations: InitialDataTranslationMap = {
     '"조금요. 무슨 말을 해야 할지 계속 머릿속으로 연습했는데, 막상 눈을 감으면 머리가 하얘지더라고요."',
   '"You don\'t need a script,"': '"미리 대본을 짜둘 필요 없어,"',
   'Sanghyeok said evenly, keeping his eyes on the road ahead as the skyline of the capital slowly emerged through the mist.':
-    '안개 너머로 수도권의 스카이라인이 서서히 모습을 드러내는 도로 앞을 주시하며 상혁이 담담하게 말했다.',
+    '안개 너머로 서울의 스카이라인이 서서히 모습을 드러내는 도로 앞을 주시하며 상혁이 담담하게 말했다.',
   '"Just say whatever you need to say for yourself."':
     '"네 스스로에게 필요한 말을 그냥 있는 그대로 해."',
   '"Whenever you\'re ready to leave, we go straight home."':
@@ -25,9 +25,9 @@ const translations: InitialDataTranslationMap = {
   'As the concrete walls of the medical facility came into view ahead, Suhwan took one last, deep breath, steadying himself for the final step before finally turning the page.':
     '앞쪽으로 의료 교정 시설의 콘크리트 담장이 시야에 들어오자, 수환은 마침내 과거의 한 페이지를 넘기기 위한 마지막 발걸음을 앞두고 마음을 가다듬으며 깊게 숨을 들이쉬었다.',
   'Road to the Capital — Suhwan & Sanghyeok': '서울로 향하는 길 — 수환과 상혁',
-  'Highway to the Capital · Sanghyeok’s Car': '수도권 고속도로 · 상혁의 차 안',
+  'Highway to the Capital · Sanghyeok’s Car': '서울로 향하는 고속도로 · 상혁의 차 안',
   'On December 23 at 14:00, Sanghyeok drives a quiet, anxious Suhwan along the misty outskirts toward the capital medical facility for Jaehyuk’s visitation.':
-    '12월 23일 오후 2시, 상혁은 재혁과의 면회를 위해 안개 낀 외곽 도로를 따라 불안해하며 말수가 적어진 수환을 데리고 수도권 의료 시설로 향한다.',
+    '12월 23일 오후 2시, 상혁은 재혁과의 면회를 위해 안개 낀 외곽 도로를 따라 불안해하며 말수가 적어진 수환을 데리고 서울 의료 시설로 향한다.',
 
   // === CH15_VISITATION_SUBTITLES & NARRATION MEMO ===
   'The visitation room was stark and antiseptic, smelling faintly of disinfectant and cold concrete.':
@@ -201,7 +201,7 @@ const translations: InitialDataTranslationMap = {
   'Suhwan stood up, gave one final, silent nod, and walked toward the door. Leaving the weight of the past behind the metal table, ready to step back out into the sunlight.':
     '수환은 자리에서 일어나 마지막으로 말없이 고개를 끄덕인 뒤 문을 향해 걸어갔다. 과거의 무게는 저 금속 테이블 뒤에 남겨둔 채, 다시 햇살 속으로 걸어 나갈 준비를 하며.',
   'The Visitation Room — Suhwan & Jaehyuk': '면회실 — 수환과 재혁',
-  'Capital Medical Facility · Secure Ward': '수도권 의료 시설 · 보호 병동',
+  'Capital Medical Facility · Secure Ward': '서울 의료 시설 · 보호 병동',
   'Inside the stark visitation room, Suhwan faces Jaehyuk one last time, learns about Shin Jaewon’s quiet visit, and steps back out toward the sunlight without forgiving—ready to live his own life.':
     '삭막한 면회실 안에서 수환은 마지막으로 재혁과 마주 앉아 신재원의 조용한 방문 소식을 듣고, 용서하지는 못했지만 자기만의 삶을 살아갈 준비를 마친 채 햇살 속으로 발걸음을 내딛는다.',
 };

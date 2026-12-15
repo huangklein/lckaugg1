@@ -4,7 +4,7 @@ id: narration-ch13-woods-backstory-part3
 chapter: 13
 title: 공터 — 통화와 계획
 location: 캠퍼스 숲 · 달빛 공터
-dateTime: Mon, Nov 2 · 02:22
+dateTime: 11월 2일 (월) · 02:22
 summary: 상혁의 감시 아래 할머니의 전화를 받은 재혁은 규가 폭발물이 설치된 버려진 벽돌 가마에 갇혀 있다는 사실을 밝힌다. 민석이 총구를 겨누며 분노하고, 시우가 경찰에 알리러 떠난 사이 왕호는 규를 구할 시간을 벌기 위해 재혁과 함께 함정 속으로 들어가겠다고 고집한다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

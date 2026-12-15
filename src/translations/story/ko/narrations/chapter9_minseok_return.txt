@@ -4,7 +4,7 @@ id: narration-ch9-minseok-return
 chapter: 9
 title: 건물 밖 — 한 번의 기회
 location: 민석의 건물 밖
-dateTime: Thu, Oct 29 · 12:34
+dateTime: 10월 29일 (목) · 12:34
 summary: 편의점에서 돌아오기 몇 초 전 상혁은 민석의 휴대전화를 잠그고 조수석에 도로 내려놓는다. 건물 앞에 도착하자 민석은 담담한 가면을 벗고, 상혁이 수사 중이라는 사실을 알고 있다며 복수를 위해 돕고 싶다면서 한 번의 기회를 더 주겠다고 말한다.
 image: /assets/media/onemorechance_91dbc1ae.jpg
 

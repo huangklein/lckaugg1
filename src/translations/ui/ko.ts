@@ -867,6 +867,12 @@ export const UI_KO: TranslationDictionary = {
   'Gyeong-gwan University Community': '경관대학교 커뮤니티',
   'GGU Community': '경관대 커뮤니티',
   'Screenshot saved': '스크린샷 저장됨',
+  "Suhwan's X Post — Birth Certificate": '수환의 X 게시물 — 출생증명서',
+  'Saturday, Oct 31 · 11:09': '10월 31일 토요일 · 11:09',
+  'Screenshot · X': '스크린샷 · X',
+  'Screenshots': '스크린샷',
+  "Suhwan (@suhwan_gg): 'just found out I was registered way later because my grandma LOST my birth certificate??? no bro how does that even happen'":
+    "수환 (@suhwan_gg): '할머니가 내 출생증명서를 잃어버리셔서 출생신고가 훨씬 늦게 됐다는 걸 방금 알았음??? 아니 그게 어떻게 가능해'",
 
   // === Character Names, Bios & Story Locations ===
   'Jaehyuk': '재혁',
@@ -1289,4 +1295,68 @@ export const UI_KO: TranslationDictionary = {
   'All Chapter 1 tasks completed': '챕터 1의 모든 목표 완료',
   'Incoming breaking alert...': '속보 알림 수신 중...',
   'Tutorial': '튜토리얼',
+
+  // === NarrationsApp & Narration Scene Intros ===
+  "Scene Memos · Sanghyeok's Observations": '장면 메모 · 상혁의 관찰 기록',
+  'Memo': '메모',
+  'Memos': '메모',
+  'No narration memos archived yet': '아직 저장된 내레이션 메모가 없습니다',
+  'Black-screen narration scenes experienced during the investigation are saved here automatically so you can review or replay them.':
+    '수사 중 경험한 블랙 스크린 내레이션 장면들은 다시 보거나 재생할 수 있도록 이곳에 자동으로 저장됩니다.',
+  'Replay Scene': '장면 다시 재생',
+  'Tap anywhere to continue': '아무 곳이나 탭하여 계속하기',
+  'Tap anywhere to exit': '아무 곳이나 탭하여 나가기',
+  'Tap anywhere to finish': '아무 곳이나 탭하여 마치기',
+  'Gyeong-gwan General Hospital · Diagnostic Wing...': '경관종합병원 · 검사동...',
+  "Sunday · Wooje's House": '일요일 · 우제의 집',
+  "Parking outside Wooje's house..": '우제의 집 밖에 주차하는 중...',
+  'Later That Afternoon · Dec 12': '그날 오후 늦게 · 12월 12일',
+  'The graduation ceremony lets out into the sunlit courtyard...':
+    '졸업식이 끝나고 햇살이 비치는 중정으로 사람들이 쏟아져 나온다...',
+  'Eleven Days Later · Dec 23': '11일 후 · 12월 23일',
+  'Distant hills and city outskirts slide past as Sanghyeok drives Suhwan toward the capital...':
+    '상혁이 수환을 태우고 서울을 향해 달리는 사이, 먼 언덕과 도시 외곽 풍경이 스쳐 지나간다...',
+  'Capital Medical Facility · Dec 23': '서울 의료 시설 · 12월 23일',
+  'Inside the secure ward, Suhwan steps into the visitation room to face Jaehyuk alone...':
+    '보호 병동 안쪽에서 수환은 재혁과 홀로 마주하기 위해 면회실로 들어선다...',
+  'Tuesday Afternoon · Neighboring Town': '화요일 오후 · 옆 동네',
+  'After Jihoon arrives at the ward, Sanghyeok drives Minseok away...':
+    '지훈이 병동에 도착한 뒤, 상혁은 민석을 태우고 자리를 떠난다...',
+  'Monday Night · Campus Woods': '월요일 밤 · 캠퍼스 숲',
+  'Out of breath in the dark trees, and a ridge path two kilometers north...':
+    '어두운 나무들 사이에서 가빠지는 숨, 그리고 북쪽으로 2킬로미터 떨어진 능선 오솔길...',
+  'Monday Night · Moonlit Clearing': '월요일 밤 · 달빛 아래 공터',
+  'An incoming call from his grandmother...': '할머니에게서 걸려온 전화...',
+  'Down to the final ring...': '마지막 신호음 직전...',
+  'Everything comes to light...': '모든 것이 드러난다...',
+  'Spilling out...': '터져 나오는 진실...',
+  "Under the crowd's gaze, the mask finally comes off...":
+    '모두의 시선 아래, 마침내 가면이 벗겨진다...',
+  'Voices cutting through the quiet trees...': '고요한 숲속 나무들 사이를 가르는 목소리들...',
+  'Monday Night · Deep Woods': '월요일 밤 · 깊은 숲',
+  'At the end of the tire tracks...': '타이어 자국이 끝나는 곳에서...',
+  'Sunday Night · Dorm 500': '일요일 밤 · 기숙사 500동',
+  "Muted line inside Wangho's pocket...": '왕호의 주머니 속에서 연결된 무음 통화...',
+  'Three Hours Later': '3시간 후',
+  'Dorm 304 · Living Room...': '기숙사 304호 · 거실...',
+  'GGU Technology Center Library...': '경관대 테크놀로지 센터 도서관...',
+  'Arriving back at Dorm 304...': '기숙사 304호에 다시 도착해...',
+  'Early Evening': '이른 저녁',
+  'Stepping out into the evening streets to look for Wangho...':
+    '왕호를 찾아 저녁 거리로 나서는 중...',
+  'Reviewing the case folders at your desk...': '책상에서 사건 파일들을 검토하는 중...',
+  'Central Precinct · Interview Room Observation': '중앙경찰서 · 조사실 참관실',
+  'Stepping out from behind the two-way mirror...': '반투명 거울 뒤에서 걸어 나오며...',
+  'Night · Searching Sector 4': '밤 · 제4구역 수색 중',
+  "Driving the route from Suhwan's house to the municipal jail...":
+    '수환의 집에서 시립 구치소로 이어지는 경로를 운전하는 중...',
+  'Wednesday, December 23': '12월 23일 수요일',
+
+  // === Additional MailApp & Narration Speakers ===
+  'Inspector Kang Minhyeok · GGPD': '강민혁 경감 · 경관경찰서',
+  'GGPD': '경관경찰서',
+  'Saved to Voice Memos': '음성 메모에 저장됨',
+  'Tap to open in Voice Memos': '탭하여 음성 메모에서 열기',
+  'Ryu Minseok': '류민석',
+  'Audio File · Interrogation Log': '음성 파일 · 신문 녹취록',
 };

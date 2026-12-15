@@ -4,7 +4,7 @@ id: narration-ch12-wooje-house
 chapter: 12
 title: 깨달음
 location: 우제의 집
-dateTime: Sun, Nov 1 · 10:15
+dateTime: 11월 1일 (일) · 10:15
 summary: 민석의 전화를 받은 뒤, 상혁은 우제의 집으로 향하고 방 안의 부서져 버린 네 친구를 마주한다.
 image: /assets/media/therelization_3de36d12.jpg
 

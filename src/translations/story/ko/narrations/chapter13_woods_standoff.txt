@@ -4,7 +4,7 @@ id: narration-ch13-woods-standoff
 chapter: 13
 title: 공터 — 대치와 진실
 location: 캠퍼스 숲 · 달빛 공터
-dateTime: Mon, Nov 2 · 01:46
+dateTime: 11월 2일 (월) · 01:46
 summary: 상혁은 왕호와 가면 쓴 살인마가 다투는 공터로 다가가 살인마가 왕호에게 총을 겨누자 모습을 드러낸다. 그리고 원조 토끼 살인마가 아닌 신은희가 그의 친어머니이며 금재는 동생이 아니라고 폭로하지만, 바로 그때 민규가 시우의 이름을 외치며 숲에서 튀어나온다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

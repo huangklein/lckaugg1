@@ -4,7 +4,7 @@ id: narration-ch13-woods-unmask
 chapter: 13
 title: 공터 — 벗겨진 가면
 location: 캠퍼스 숲 · 달빛 공터
-dateTime: Mon, Nov 2 · 01:55
+dateTime: 11월 2일 (월) · 01:55
 summary: 민규가 계속 소리치는 사이 왕호는 상혁 곁으로 빠져나오고, 창백하게 얼어붙은 수환 뒤에 묶였다가 차를 도둑맞아 분노한 시우가 공터로 뛰쳐나온다. 마침내 가면 쓴 살인마가 가면을 벗자 재혁이 울면서 총을 떨어뜨리고, 수환도 그 옆에서 무너져 내린다.
 image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
 

@@ -4,7 +4,7 @@ id: narration-ch11-after-eunhee
 chapter: 11
 title: 중부경찰서
 location: 중부경찰서
-dateTime: Sat, Oct 31 · 11:48
+dateTime: 10월 31일 (토) · 11:48
 summary: 신은희가 경찰서를 박차고 나간 뒤, 상혁은 양면 거울 뒤에서 나와 은희의 과거에 대한 가설을 공유한다.
 image: /assets/media/Precintchap11_1bb5c10a.jpg
 
